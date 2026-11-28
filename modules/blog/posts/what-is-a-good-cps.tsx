@@ -4,9 +4,11 @@ import type { PostMeta } from "@/modules/blog";
 
 export const meta: PostMeta = {
   slug: "what-is-a-good-cps",
-  title: "What Is a Good CPS? Click Speed Explained",
+  // The number is in the title: 391 impressions at position 8.8 and zero
+  // clicks in Nov 2026 said the old title promised an answer without giving one.
+  title: "What Is a Good CPS? 6–7 Is Average, 10+ Is Fast",
   description:
-    "What is a good CPS (clicks per second)? See average click speed, what fast clickers hit, and the techniques — jitter and butterfly clicking — that boost it.",
+    "A good CPS is 8–10 clicks per second; the average is 6–7. See the full scale, test your own click speed, and learn jitter and butterfly clicking.",
   keywords: [
     "what is a good cps",
     "average cps",
@@ -23,6 +25,12 @@ export const meta: PostMeta = {
 export function Body() {
   return (
     <>
+      {/* The answer first, in one paragraph: what the search is asking, and what a snippet can lift. */}
+      <p>
+        <strong>A good CPS is 8–10 clicks per second.</strong> Most people click <strong>6–7 CPS</strong> in a
+        short burst; anything above 10 usually means a technique like jitter or butterfly clicking, and 15+ is
+        beyond the normal human range.
+      </p>
       <p>
         <strong>CPS</strong> stands for <strong>clicks per second</strong> — how many times you can click your
         mouse in one second. It&apos;s a popular benchmark among gamers, especially for games like Minecraft

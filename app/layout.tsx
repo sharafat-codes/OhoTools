@@ -96,6 +96,11 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${inter.variable} ${spaceGrotesk.variable} ${geistMono.variable} ${manrope.variable} h-full antialiased`}
     >
+      <head>
+        {/* Impact.com site verification. Impact reads `value`, not `content`,
+           which metadata.other can't emit, so the tag is written by hand. */}
+        <meta name="impact-site-verification" {...{ value: "33e3745c-3305-42f4-8b2d-94823bb4d671" }} />
+      </head>
       <body
         suppressHydrationWarning
         className="min-h-full flex flex-col"
