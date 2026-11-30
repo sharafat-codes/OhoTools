@@ -16,7 +16,7 @@ import { SITE_URL as siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Free Online Tools",
-  description: `${TOOL_COUNT_LABEL} free online tools — PDF & document converters, AI writing, image, audio & video tools, calculators, and developer tools. Fast, private, no sign-up.`,
+  description: `${TOOL_COUNT_LABEL} free online tools — PDF & document converters, AI writing, image, audio & video tools, calculators, and developer tools. Most run in your browser with no sign-up.`,
   keywords: [
     "free online tools",
     "online tools",
@@ -63,7 +63,7 @@ export default function ToolsHub() {
       {
         "@type": "CollectionPage",
         name: "Free Online Tools — OhoTool",
-        description: `${devTools.length} free, browser-based tools for PDF, images, text, code, and more.`,
+        description: `${devTools.length} online tools for PDF, images, text, code, and more; most are free and run in the browser.`,
         url: `${siteUrl}/tools`,
       },
       {
@@ -93,8 +93,8 @@ export default function ToolsHub() {
           Free online tools
         </h1>
         <p className="mt-4 text-muted-foreground">
-          {devTools.length} fast, private, browser-based tools for PDF, images,
-          text, code, and more. No sign-up, nothing uploaded.
+          {devTools.length} tools for PDF, images, text, code, and more. Most run in
+          your browser with no sign-up; each tool says if anything goes to a server.
         </p>
       </div>
 
