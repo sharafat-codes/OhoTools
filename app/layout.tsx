@@ -148,11 +148,15 @@ gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);`}
               src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
               strategy="afterInteractive"
             />
+            {/* page_location drops the query and hash on /card/ (?d= is the
+               whole card: names, message, photo, event details) and /f/ (the
+               #fragment is the file's decryption key) so neither reaches GA. */}
             <Script id="ga4-init" strategy="afterInteractive">
               {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', '${GA_ID}');`}
+var p=location.pathname;
+gtag('config', '${GA_ID}', (p.indexOf('/card/')===0||p.indexOf('/f/')===0)?{page_location:location.origin+p}:{});`}
             </Script>
             {/* Google AdSense loader — server-rendered into <head> so the code
                snippet is a real tag (verification + reliable ad serving). Ad-free
