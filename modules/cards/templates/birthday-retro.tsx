@@ -38,7 +38,7 @@ export function BirthdayRetro({ data, fireKey = 0 }: { data: CardData; fireKey?:
       <div className="rt-content">
         {data.photo && <img src={data.photo} alt="" className="rt-photo" />}
         <div className="rt-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="rt-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="rt-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <p className="rt-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="rt-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}
       </div>

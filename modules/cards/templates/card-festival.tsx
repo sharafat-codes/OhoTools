@@ -91,7 +91,7 @@ export function CardFestival({ data, fireKey = 0 }: { data: CardData; fireKey?: 
       <div className="cf-content">
         {data.photo && <img src={data.photo} alt="" className="cf-photo" />}
         <div className="cf-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="cf-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="cf-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="cf-rule"><span className="cf-orn">{isEid ? "☾" : isChristmas ? "❄" : "✦"}</span></div>
         <p className="cf-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="cf-from"><span style={elemStyle(data, "from")}>— {data.from}</span></div>}

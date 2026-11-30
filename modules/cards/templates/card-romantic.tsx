@@ -32,7 +32,7 @@ export function CardRomantic({ data, fireKey = 0 }: { data: CardData; fireKey?: 
       <div className="br-content">
         {data.photo && <img src={data.photo} alt="" className="br-photo" />}
         <div className="br-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="br-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="br-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="br-rule"><span className="br-diamond">♥</span></div>
         <p className="br-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="br-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

@@ -65,7 +65,7 @@ export function CardBotanical({ data, fireKey = 0 }: { data: CardData; fireKey?:
       <div className="bt-content">
         {data.photo && <img src={data.photo} alt="" className="bt-photo" />}
         <div className="bt-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="bt-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="bt-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="bt-rule"><span className="bt-leaf">❧</span></div>
         <p className="bt-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="bt-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

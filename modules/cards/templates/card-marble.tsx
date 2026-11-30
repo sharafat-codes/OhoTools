@@ -57,7 +57,7 @@ export function CardMarble({ data, fireKey = 0 }: { data: CardData; fireKey?: nu
       <div className="mb-content">
         {data.photo && <img src={data.photo} alt="" className="mb-photo" />}
         <div className="mb-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="mb-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="mb-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="mb-rule"><span className="mb-dot" /></div>
         <p className="mb-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="mb-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

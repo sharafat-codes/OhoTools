@@ -85,7 +85,7 @@ export function BirthdayWish({ data, fireKey = 0 }: { data: CardData; fireKey?: 
       <div className="wi-content">
         {data.photo && <img src={data.photo} alt="" className="wi-photo" />}
         <div className="wi-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="wi-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="wi-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <p className="wi-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="wi-from"><span style={elemStyle(data, "from")}>— {data.from}</span></div>}
       </div>

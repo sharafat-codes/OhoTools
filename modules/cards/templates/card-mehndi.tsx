@@ -77,7 +77,7 @@ export function CardMehndi({ data, fireKey = 0 }: { data: CardData; fireKey?: nu
           <span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span>
           <span className="mh-orn">۞</span>
         </div>
-        <h1 className="mh-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="mh-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="mh-rule"><span className="mh-dot" /></div>
         <p className="mh-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="mh-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

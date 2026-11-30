@@ -57,7 +57,7 @@ export function CardMonogram({ data, fireKey = 0 }: { data: CardData; fireKey?: 
         )}
 
         <div className="mg-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="mg-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="mg-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="mg-rule"><span className="mg-dot" /></div>
         <p className="mg-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="mg-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

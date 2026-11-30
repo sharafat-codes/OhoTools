@@ -32,7 +32,7 @@ export function BirthdayElegant({ data, fireKey = 0 }: { data: CardData; fireKey
       <div className="be-content">
         {data.photo && <img src={data.photo} alt="" className="be-photo" />}
         <div className="be-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="be-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="be-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="be-rule" />
         <p className="be-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="be-from"><span style={elemStyle(data, "from")}>with love, {data.from}</span></div>}

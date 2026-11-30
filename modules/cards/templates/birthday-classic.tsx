@@ -55,7 +55,7 @@ export function BirthdayClassic({ data, fireKey = 0 }: { data: CardData; fireKey
       <div className="bc-content">
         {data.photo && <img src={data.photo} alt="" className="bc-photo" />}
         <div className="bc-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="bc-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="bc-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <p className="bc-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="bc-from"><span style={elemStyle(data, "from")}>— {data.from}</span></div>}
       </div>

@@ -69,7 +69,7 @@ export function CardStringLights({ data, fireKey = 0 }: { data: CardData; fireKe
       <div className="sl-content">
         {data.photo && <img src={data.photo} alt="" className="sl-photo" />}
         <div className="sl-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="sl-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="sl-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="sl-rule" />
         <p className="sl-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="sl-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

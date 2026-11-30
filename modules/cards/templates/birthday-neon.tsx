@@ -20,7 +20,7 @@ export function BirthdayNeon({ data, fireKey = 0 }: { data: CardData; fireKey?: 
       <div className="bn-content">
         {data.photo && <img src={data.photo} alt="" className="bn-photo" />}
         <div className="bn-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="bn-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="bn-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <p className="bn-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="bn-from"><span style={elemStyle(data, "from")}>— {data.from}</span></div>}
       </div>

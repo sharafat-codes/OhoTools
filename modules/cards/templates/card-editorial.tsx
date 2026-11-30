@@ -26,7 +26,7 @@ export function CardEditorial({ data, fireKey = 0 }: { data: CardData; fireKey?:
       <div className="ed-content">
         {data.photo && <img src={data.photo} alt="" className="ed-photo" />}
         <div className="ed-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="ed-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="ed-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="ed-rule" />
         <p className="ed-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="ed-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

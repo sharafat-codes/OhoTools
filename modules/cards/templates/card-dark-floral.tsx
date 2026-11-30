@@ -96,7 +96,7 @@ export function CardDarkFloral({ data, fireKey = 0 }: { data: CardData; fireKey?
       <div className="df-content">
         {data.photo && <img src={data.photo} alt="" className="df-photo" />}
         <div className="df-eyebrow"><span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="df-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="df-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="df-rule"><span className="df-dot" /></div>
         <p className="df-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="df-from"><span style={elemStyle(data, "from")}>{data.from}</span></div>}

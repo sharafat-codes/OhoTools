@@ -31,7 +31,7 @@ export function BirthdayLuxe({ data, fireKey = 0 }: { data: CardData; fireKey?: 
       <div className="bl-content">
         {data.photo && <img src={data.photo} alt="" className="bl-photo" />}
         <div className="bl-eyebrow">✦ <span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span> ✦</div>
-        <h1 className="bl-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="bl-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <div className="bl-rule" />
         <p className="bl-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="bl-from"><span style={elemStyle(data, "from")}>— {data.from}</span></div>}

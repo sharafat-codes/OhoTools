@@ -35,7 +35,7 @@ export function BirthdayPlayful({ data, fireKey = 0 }: { data: CardData; fireKey
       <div className="bp-content">
         {data.photo && <img src={data.photo} alt="" className="bp-photo" />}
         <div className="bp-eyebrow">🥳 <span style={elemStyle(data, "eyebrow")}>{occ.eyebrow}</span></div>
-        <h1 className="bp-name"><span style={elemStyle(data, "name")}>{data.to}</span></h1>
+        <h2 className="bp-name"><span style={elemStyle(data, "name")}>{data.to}</span></h2>
         <p className="bp-msg"><span style={elemStyle(data, "message")}>{data.message}</span></p>
         {data.from.trim() && <div className="bp-from">🎈 <span style={elemStyle(data, "from")}>{data.from}</span></div>}
       </div>
