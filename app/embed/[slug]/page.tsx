@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const tool = getTool(slug);
   return {
-    title: tool ? `${tool.name} — OhoTool` : "OhoTool",
+    title: tool ? tool.name : { absolute: "OhoTool" },
     robots: { index: false, follow: true },
   };
 }
