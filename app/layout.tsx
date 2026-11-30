@@ -158,16 +158,11 @@ gtag('js', new Date());
 var p=location.pathname;
 gtag('config', '${GA_ID}', (p.indexOf('/card/')===0||p.indexOf('/f/')===0)?{page_location:location.origin+p}:{});`}
             </Script>
-            {/* Google AdSense loader — server-rendered into <head> so the code
-               snippet is a real tag (verification + reliable ad serving). Ad-free
-               for Pro is enforced at the ad-unit level; keep Auto Ads OFF. */}
-            <Script
-              id="adsense"
-              async
-              src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9457374000076613"
-              crossOrigin="anonymous"
-              strategy="beforeInteractive"
-            />
+            {/* No AdSense loader: the site serves no ads (AdSense not approved,
+               ADSENSE_ENABLED/ADSTERRA_ENABLED false in components/ad-unit.tsx),
+               and the loader cost every visitor ~280 KB of ad script for nothing.
+               If ads come back, re-add adsbygoogle.js?client=ca-pub-9457374000076613
+               here with strategy="beforeInteractive". */}
           </>
         )}
       </body>
