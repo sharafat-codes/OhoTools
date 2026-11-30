@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { notFound } from "next/navigation";
 
 import { prisma } from "@/lib/prisma";
 import { normalizeCard, OCCASIONS, hasSite } from "@/modules/cards/types";
@@ -58,22 +58,7 @@ export default async function Page({ params }: { params: Params }) {
   const { code } = await params;
   const found = await load(code);
 
-  if (!found) {
-    return (
-      <main className="grid min-h-[100dvh] place-items-center bg-background p-8 text-center">
-        <div className="max-w-sm">
-          <h1 className="font-heading text-2xl font-semibold">Card not found</h1>
-          <p className="mt-2 text-muted-foreground">This card link may have expired or been removed.</p>
-          <Link
-            href="/tools/cards"
-            className="mt-5 inline-flex rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground hover:bg-primary/90"
-          >
-            Make your own
-          </Link>
-        </div>
-      </main>
-    );
-  }
+  if (!found) notFound();
 
   // A plain card fills the viewport and never scrolls. A card with website
   // sections keeps the animation as a full-height opening, then scrolls into
