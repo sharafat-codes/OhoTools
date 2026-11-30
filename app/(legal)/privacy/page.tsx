@@ -4,7 +4,7 @@ import { CookiePreferencesButton } from "@/components/cookie-consent";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How OhoTool collects, uses, and protects your data.",
+  description: "What OhoTool collects, which tools process data in your browser or on a server, who our providers are, how long data is kept, and how to delete it.",
   alternates: { canonical: "/privacy" },
 };
 

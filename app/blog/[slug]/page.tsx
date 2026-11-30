@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clampDescription, fitTitle } from "@/lib/seo-text";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeftIcon } from "lucide-react";
@@ -42,8 +43,8 @@ export async function generateMetadata({
   });
   const images = [{ url: image, width: 1200, height: 630 }];
   return {
-    title: meta.title,
-    description: meta.description,
+    title: fitTitle(meta.title),
+    description: clampDescription(meta.description),
     keywords: meta.keywords,
     alternates: { canonical: `/blog/${meta.slug}` },
     openGraph: {

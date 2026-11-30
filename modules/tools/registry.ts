@@ -131,6 +131,7 @@ import {
 import type { Metadata } from "next";
 
 import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { clampDescription, fitTitle } from "@/lib/seo-text";
 import { conversionTools, conversionSlugs } from "@/modules/tools/conversions";
 import { imageFormatTools, imageFormatSlugs } from "@/modules/tools/image-formats";
 import { gameTools, gameSlugs } from "@/modules/tools/games";
@@ -3876,7 +3877,7 @@ export function toolMetadata(slug: string): Metadata {
   const images = [{ url: image, width: 1200, height: 630 }];
   return {
     title: tool.name,
-    description: tool.description,
+    description: clampDescription(tool.description),
     keywords: tool.keywords,
     alternates: { canonical: path },
     // Thin generated pages are noindexed (follow kept so link equity still flows).
@@ -4572,8 +4573,8 @@ export function categoryMetadata(slug: string): Metadata {
   });
   const images = [{ url: image, width: 1200, height: 630 }];
   return {
-    title: cat.seoTitle,
-    description: cat.seoDescription,
+    title: fitTitle(cat.seoTitle),
+    description: clampDescription(cat.seoDescription),
     keywords: cat.keywords,
     alternates: { canonical: path },
     openGraph: {

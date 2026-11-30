@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clampDescription } from "@/lib/seo-text";
 import { LockIcon, ZapIcon, TimerIcon } from "lucide-react";
 
 import { SendTool } from "@/modules/transfer/components/send-tool";
@@ -14,7 +15,7 @@ const description =
 
 export const metadata: Metadata = {
   title,
-  description,
+  description: clampDescription(description),
   keywords: [
     "send a file",
     "share files online",

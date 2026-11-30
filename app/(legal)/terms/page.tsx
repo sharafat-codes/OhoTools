@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms that govern your use of OhoTool.",
+  description: "The terms for using OhoTool: accounts, acceptable use, Pro billing, free tools, your content, dynamic QR codes and links, and liability.",
   alternates: { canonical: "/terms" },
 };
 

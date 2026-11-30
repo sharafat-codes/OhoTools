@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Refund Policy",
-  description: "OhoTool's refund policy for Pro subscriptions.",
+  description: "OhoTool's refund policy for Pro: payments and billing, cancelling, the 14-day money-back guarantee, exceptions, and how to request a refund.",
   alternates: { canonical: "/refunds" },
 };
 

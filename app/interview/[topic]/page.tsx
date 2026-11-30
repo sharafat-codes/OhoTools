@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clampDescription } from "@/lib/seo-text";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRightIcon, MessagesSquareIcon, SparklesIcon } from "lucide-react";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ topic: st
   const image = ogImageUrl({ eyebrow: "Interview Prep", title: bank.title, subtitle: `${bank.questions.length} questions with answers` });
   return {
     title: bank.title,
-    description: bank.description,
+    description: clampDescription(bank.description),
     alternates: { canonical: `/interview/${bank.slug}` },
     openGraph: { type: "article", title, description: bank.description, url: `${siteUrl}/interview/${bank.slug}`, images: [{ url: image, width: 1200, height: 630 }] },
     twitter: { card: "summary_large_image", title, description: bank.description, images: [image] },
