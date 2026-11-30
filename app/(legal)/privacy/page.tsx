@@ -27,7 +27,7 @@ export default function PrivacyPage() {
         <li><strong>Content you create</strong> — the QR codes, barcodes, and links you generate and choose to save to your account, along with their settings.</li>
         <li><strong>AI Mock Interview history</strong> — when you complete a mock interview, we save its feedback report (scores, strengths, areas to improve, and per-question feedback) to your account so you can track your progress over time. Free accounts keep only the most recent interview; Pro accounts keep the full history and can export it as a PDF. You can delete any saved interview at any time from your dashboard, and we never share it.</li>
         <li><strong>Scan data</strong> — for dynamic QR codes, each scan is logged with its timestamp, device/browser type, referring source, and approximate country, so we can show you scan analytics. We do not store full IP addresses.</li>
-        <li><strong>Billing information</strong> — processed by our payment providers, Paddle (Merchant of Record, for international customers) and Safepay (for customers in Pakistan). We receive your subscription/payment status and limited billing metadata, but never your full card number.</li>
+        <li><strong>Billing information</strong> — processed by our payment provider, Paddle, which acts as Merchant of Record. We receive your subscription/payment status and limited billing metadata, but never your full card number.</li>
         <li><strong>Usage &amp; analytics data</strong> — aggregate, privacy-friendly usage statistics (see &quot;Analytics&quot; below) and basic technical information needed to operate and secure the service.</li>
       </ul>
 
@@ -133,14 +133,16 @@ export default function PrivacyPage() {
       <h2>Service providers</h2>
       <p>We share data only with the providers that help us operate OhoTool:</p>
       <ul>
-        <li><strong>Supabase</strong> — database hosting for your account and saved content.</li>
+        <li><strong>Supabase</strong> — database and file storage for your account, saved content, shared cards, card media, and encrypted Send files.</li>
         <li><strong>Hostinger</strong> — application hosting.</li>
-        <li><strong>Paddle</strong> — payment processing and subscription management (Merchant of Record) for international customers.</li>
-        <li><strong>Safepay</strong> — payment processing for customers in Pakistan.</li>
+        <li><strong>Paddle</strong> — payment processing and Pro purchases (Merchant of Record).</li>
         <li><strong>Resend</strong> — delivery of transactional emails.</li>
         <li><strong>Google AdSense</strong> — advertising on the free tier (see &quot;Advertising&quot;).</li>
         <li><strong>Adsterra</strong> — advertising on the free tier when enabled, loaded only with your consent (see &quot;Advertising&quot;).</li>
-        <li><strong>OpenAI</strong> — powers our AI tools; text you submit to an AI tool is sent to process that request and is not used to train models.</li>
+        <li><strong>OpenAI</strong> — powers our AI tools, the AI Mock Interview, and the resume reviewer; text you submit to them is sent to process that request and is not used to train models.</li>
+        <li><strong>Cloudmersive</strong> — document conversion for the server-side converters (Word, Excel, and PowerPoint to PDF, PDF to Word and PowerPoint, HTML and URL to PDF, Excel to CSV, and HEIC images). The file or URL passes through our server to Cloudmersive and the result is returned to you; we don&apos;t keep a copy.</li>
+        <li><strong>Google</strong> — &quot;Sign in with Google&quot;, if you choose it (we receive your name, email address, and profile picture), and the Google Drive picker, if you import a file from Drive.</li>
+        <li><strong>Dropbox</strong> — the Dropbox file picker, if you import a file from Dropbox. Imported files may pass through our server on their way to your browser and are not stored.</li>
       </ul>
       <p>
         Each provider processes data only as needed to deliver its service and under its own terms

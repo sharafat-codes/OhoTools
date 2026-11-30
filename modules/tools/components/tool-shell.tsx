@@ -162,7 +162,7 @@ export function ToolShell({
           : tool.serverSide
           ? category?.name === "AI"
             ? "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs."
-            : "Your file is processed securely on our server for conversion, then deleted."
+            : "This conversion is done by our provider, Cloudmersive: your file passes through our server to Cloudmersive and the result comes straight back to you. We don’t keep a copy."
           : "Runs entirely in your browser — nothing is uploaded."}
       </p>
 
