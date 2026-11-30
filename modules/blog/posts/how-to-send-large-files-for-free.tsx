@@ -35,7 +35,7 @@ export function Body() {
       </p>
       <ol className="mb-4 list-decimal pl-5 text-muted-foreground [&_a]:text-primary [&_a]:underline">
         <li>Open <Link href="/send">Send</Link> and choose your file.</li>
-        <li>Optionally set a password and pick when it should auto-delete (up to 24 hours).</li>
+        <li>Optionally set a password and pick when it should expire (up to 24 hours on the free plan, up to 7 days with Pro).</li>
         <li>Click <strong>Create secure link</strong> and share the link — or let the other person scan the QR code.</li>
       </ol>
       <p>
@@ -73,7 +73,7 @@ export function Body() {
       <h3>Is it really free?</h3>
       <p>Yes — no account, no payment, no watermark. Just send and share the link.</p>
       <h3>How long does the file stay available?</h3>
-      <p>You choose, up to 24 hours, after which it&apos;s permanently deleted.</p>
+      <p>You choose: up to 24 hours on the free plan or up to 7 days with Pro. After that the link stops working and the file is permanently deleted.</p>
       <h3>Can the recipient download it on their phone?</h3>
       <p>Yes — the link opens on any device, and they can scan the QR code to grab it on a phone.</p>
     </>

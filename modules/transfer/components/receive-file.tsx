@@ -143,7 +143,7 @@ export function ReceiveFile({ id }: { id: string }) {
       <div className="flex flex-col items-center gap-3 rounded-xl border border-border bg-card p-8 text-center">
         <TriangleAlertIcon className="size-8 text-muted-foreground" />
         <p className="text-sm text-muted-foreground">{error}</p>
-        <p className="text-xs text-muted-foreground">Shared files auto-delete after up to 24 hours.</p>
+        <p className="text-xs text-muted-foreground">Shared files are deleted when their link expires (after up to 24 hours, or up to 7 days for Pro senders).</p>
       </div>
     );
   }

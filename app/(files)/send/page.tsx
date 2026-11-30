@@ -10,7 +10,7 @@ const MAX_MB = Math.round(FREE_MAX_BYTES / 1024 / 1024);
 
 const title = "Send a File — Free, Encrypted File Sharing (No Sign-Up)";
 const description =
-  "Send and share files online for free with a secure link — no sign-up. Files are end-to-end encrypted in your browser, can be password-protected, and auto-delete within 24 hours. Transfer files between your phone and computer in seconds.";
+  "Send and share files online for free with a secure link — no sign-up. Files are end-to-end encrypted in your browser, can be password-protected, and expire after up to 24 hours (up to 7 days with Pro). Transfer files between your phone and computer in seconds.";
 
 export const metadata: Metadata = {
   title,
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "How long do files last?",
-    a: "You choose an expiry up to 24 hours. After that the file is automatically and permanently deleted from our servers.",
+    a: "You choose when the link expires: up to 24 hours on the free plan, or 3 or 7 days with Pro. After that the link stops working and the encrypted file is permanently deleted from our storage.",
   },
   {
     q: "How big can the file be?",
@@ -107,7 +107,7 @@ export default function SendPage() {
         </h1>
         <p className="mt-4 text-pretty text-muted-foreground">
           Drop a file, get a link. It&apos;s encrypted in your browser before it ever leaves your
-          device, and it auto-deletes within 24 hours. No sign-up.
+          device, and the link expires after up to 24 hours (up to 7 days with Pro). No sign-up.
         </p>
       </div>
 
@@ -118,7 +118,7 @@ export default function SendPage() {
       {/* Trust points */}
       <div className="mt-12 grid gap-4 sm:grid-cols-3">
         <Point icon={LockIcon} title="End-to-end encrypted" body="The key stays in the link — we can't read your file." />
-        <Point icon={TimerIcon} title="Auto-deletes" body="Choose an expiry up to 24 hours; then it's gone for good." />
+        <Point icon={TimerIcon} title="Auto-deletes" body="Pick an expiry of up to 24 hours (up to 7 days with Pro); then the link stops working and the file is deleted." />
         <Point icon={ZapIcon} title="No sign-up" body="Send instantly. Scan the QR to open it on any device." />
       </div>
 

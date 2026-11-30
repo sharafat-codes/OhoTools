@@ -51,7 +51,7 @@ export function Body() {
       <ul>
         <li><strong>Send the password separately.</strong> Text it or say it in person — don&apos;t put it in the same email as the link.</li>
         <li><strong>Use a strong password</strong> that isn&apos;t easy to guess, especially for sensitive documents.</li>
-        <li><strong>Set a short expiry.</strong> Files auto-delete after up to 24 hours, so they don&apos;t linger.</li>
+        <li><strong>Set a short expiry.</strong> Links expire after up to 24 hours on the free plan (up to 7 days with Pro), so files don&apos;t linger.</li>
       </ul>
 
       <h2>Related: document handling</h2>

@@ -442,7 +442,7 @@ export default async function Home() {
                 <h2 className="font-heading text-lg font-semibold tracking-tight">Need to send a file?</h2>
                 <p className="mt-1 text-sm text-muted-foreground">
                   Share any file with a private, end-to-end encrypted link — free, no sign-up, and it
-                  auto-deletes within 24 hours.
+                  expires after up to 24 hours (up to 7 days with Pro).
                 </p>
               </div>
               <Button className="w-fit" render={<Link href="/send" />}>
