@@ -157,7 +157,9 @@ export function ToolShell({
       {category?.name === "Cards & Invitations" && <InvitifyPromo slug={tool.slug} className="mt-8" />}
 
       <p className="mt-4 text-center text-xs text-muted-foreground">
-        {tool.serverSide
+        {category?.name === "Cards & Invitations"
+          ? "When you share a card, it is saved on our server so the link works. Sign in to delete it from your dashboard later."
+          : tool.serverSide
           ? category?.name === "AI"
             ? "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs."
             : "Your file is processed securely on our server for conversion, then deleted."

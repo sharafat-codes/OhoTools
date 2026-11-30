@@ -12,7 +12,7 @@ export default function PrivacyPage() {
   return (
     <article>
       <h1 className="font-heading text-3xl font-semibold tracking-tight">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-muted-foreground">Last updated: October 14, 2026</p>
+      <p className="mt-2 text-sm text-muted-foreground">Last updated: November 30, 2026</p>
 
       <p className="mt-6">
         This Privacy Policy explains how OhoTool (&quot;OhoTool&quot;, &quot;we&quot;, &quot;us&quot;) collects,
@@ -35,7 +35,22 @@ export default function PrivacyPage() {
       <p>
         Our free utilities (formatters, converters, calculators, generators, and similar) run
         entirely in your browser. The text, files, and values you enter into them are processed
-        on your device and are <strong>not uploaded to or stored on our servers</strong>.
+        on your device and are <strong>not uploaded to or stored on our servers</strong>. Each
+        tool page says which of its features are the exception and send data to a server.
+      </p>
+
+      <h2>Cards and invitations</h2>
+      <p>
+        When you copy or share a card or invitation, we save it on our servers so its short link
+        works. The saved card includes everything you put in it: names, the message, any photo,
+        event details, and phone numbers. Anyone who has the link can open the card, so share it only
+        with people you want to see it. We count how many times the link is opened, and RSVPs that
+        guests send are stored with the card and emailed to you.
+      </p>
+      <p>
+        If you were signed in when you shared it, the card appears in your dashboard and you can
+        delete it, along with its RSVPs, at any time. If you were not signed in, the card is kept so
+        the link keeps working; email us the link at the address below and we will delete it.
       </p>
 
       <h2>How we use your information</h2>
@@ -109,8 +124,8 @@ export default function PrivacyPage() {
       <h2>Email notifications &amp; updates</h2>
       <p>
         When you make a card, you can optionally enter your email to be{" "}
-        <strong>notified when the card is opened</strong>. We store that email only to send that
-        notification. If you also tick the optional box, we may send you occasional product updates
+        <strong>notified when the card is opened</strong>. We store that email with the card and use
+        it only for that notification; it is deleted when the card is deleted. If you also tick the optional box, we may send you occasional product updates
         (new templates, seasonal cards). Every such email includes an{" "}
         <strong>unsubscribe</strong> link, and you can opt out at any time. We never sell your email.
       </p>
