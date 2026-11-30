@@ -4527,7 +4527,7 @@ export const categoryPages: CategoryPage[] = [
     intro:
       "Create beautiful animated cards and invitations in minutes — birthdays, weddings, engagements, anniversaries, and festivals like Eid and Diwali. Personalize the names, message, photo, theme, and music, then share a link that opens as a full-screen animated card. Everything runs in your browser, with no sign-up.",
     faqs: [
-      { q: "Are these card makers free?", a: "Yes — every occasion has free designs, and no sign-up is needed to make and share a card. Premium designs, downloads, and the invitation website are part of the Pro pass. When you share, we store the card so your short link works and you can see it was opened. If you were signed in, you can delete it from your dashboard at any time; otherwise email us the link to have it deleted." },
+      { q: "Are these card makers free?", a: "Yes — every occasion has free designs, and no sign-up is needed to make and share a card. Premium designs, downloads, and the invitation website are part of the Pro pass. When you share, we store the card so your short link works and you can see it was opened. If you were signed in, you can delete it from your dashboard at any time; otherwise it is deleted automatically after a year without being opened, or sooner if you email us the link." },
       { q: "How do people open the card?", a: "They just tap the link — it opens as a full-screen animated card on any phone or computer, no app needed. Great for WhatsApp." },
       { q: "Can I add a photo and music?", a: "Yes — add a photo and turn on music, and they play when the card is opened. Pro adds custom colors, no watermark, and image or video downloads." },
     ],

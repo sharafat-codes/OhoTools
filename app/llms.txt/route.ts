@@ -37,7 +37,7 @@ export function GET() {
   lines.push(`- AI tools need a free account. Free accounts get ${FREE_DAILY_AI_LIMIT} AI runs per day in total, shared across all AI tools, reset at midnight UTC. Text sent to AI tools goes to OpenAI.`);
   lines.push("- Office, HEIC, HTML and URL conversions run on a server through Cloudmersive and need OhoTool Pro.");
   lines.push("- Some PDF and image tools are free with limits (for example, Merge PDF combines up to 2 files and Compress PDF handles 1 file at a time on the free plan); Pro removes the limits.");
-  lines.push("- Cards and invitations are free to make and share. When shared, the card is saved on OhoTool's server so its short link works; anyone with the link can open it.");
+  lines.push("- Cards and invitations are free to make and share. When shared, the card is saved on OhoTool's server so its short link works; anyone with the link can open it. Cards shared without an account are deleted after 12 months without being opened.");
   lines.push(`- Pricing: ${siteUrl}/pricing. Privacy policy: ${siteUrl}/privacy.`);
   lines.push("");
   lines.push(

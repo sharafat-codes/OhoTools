@@ -49,8 +49,9 @@ export default function PrivacyPage() {
       </p>
       <p>
         If you were signed in when you shared it, the card appears in your dashboard and you can
-        delete it, along with its RSVPs, at any time. If you were not signed in, the card is kept so
-        the link keeps working; email us the link at the address below and we will delete it.
+        delete it, along with its RSVPs, at any time. If you were not signed in, the card is kept while
+        its link is in use and deleted automatically, with its RSVPs, once the link has gone 12 months
+        without being opened. To have it deleted sooner, email us the link at the address below.
       </p>
 
       <h2>How we use your information</h2>
