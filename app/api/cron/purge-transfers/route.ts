@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 
 import { prisma } from "@/lib/prisma";
 import { isTransferConfigured, removeObjects } from "@/lib/transfer-storage";
@@ -6,11 +6,15 @@ import { isTransferConfigured, removeObjects } from "@/lib/transfer-storage";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// Purge expired transfers (rows + storage objects). Called hourly by Vercel Cron
-// (see vercel.json). Protected by CRON_SECRET when set.
-export async function GET(req: Request) {
+// Purge expired transfers (rows + storage objects). Run daily by a Hostinger
+// cron. Protected by CRON_SECRET, passed as ?secret=<CRON_SECRET> or as an
+// "Authorization: Bearer" header — the same contract as expire-pro and indexnow.
+export async function GET(req: NextRequest) {
   const secret = process.env.CRON_SECRET;
-  if (secret && req.headers.get("authorization") !== `Bearer ${secret}`) {
+  const provided =
+    req.nextUrl.searchParams.get("secret") ??
+    req.headers.get("authorization")?.replace(/^Bearer\s+/i, "");
+  if (secret && provided !== secret) {
     return NextResponse.json({ error: "Unauthorized." }, { status: 401 });
   }
   if (!isTransferConfigured()) {
