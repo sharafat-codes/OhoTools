@@ -11,7 +11,7 @@ const MAX_MB = Math.round(FREE_MAX_BYTES / 1024 / 1024);
 
 const title = "Send a File — Free, Encrypted File Sharing (No Sign-Up)";
 const description =
-  "Send and share files online for free with a secure link — no sign-up. Files are end-to-end encrypted in your browser, can be password-protected, and expire after up to 24 hours (up to 7 days with Pro). Transfer files between your phone and computer in seconds.";
+  "Send files free with an encrypted link, no sign-up. Files are encrypted in your browser, can have a password, and expire in up to 24 hours (7 days with Pro).";
 
 export const metadata: Metadata = {
   title,

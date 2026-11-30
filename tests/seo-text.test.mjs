@@ -33,6 +33,19 @@ test("a single over-long sentence is cut at a word and gets an ellipsis", () => 
   assert.ok(!out.includes("wor…"), "does not split a word");
 });
 
+test("a short lead sentence followed by a long one is not reduced to a stub", () => {
+  const meme = "Free online meme generator. Upload an image, add classic top and bottom captions (or get AI caption ideas), pick a text size and color, and download — no watermark, nothing uploaded.";
+  const out = clampDescription(meme);
+  assert.ok(out.length <= META_DESCRIPTION_MAX, `length ${out.length}`);
+  assert.ok(out.length >= META_DESCRIPTION_MAX * 0.6, `too short: ${out}`);
+  assert.ok(out.startsWith("Free online meme generator. Upload an image"));
+});
+
+test("kept sentences are joined with a single space", () => {
+  const out = clampDescription("Free online screen recorder. Record your screen, a window, or a tab with audio and your mic — right in your browser. " + "More text that will not fit. ".repeat(3));
+  assert.ok(!out.includes("  "), JSON.stringify(out));
+});
+
 test("never exceeds the limit for any registry-like input", () => {
   for (let n = 100; n < 400; n += 7) {
     const text = ("Lorem ipsum dolor sit amet, consectetur. ".repeat(20)).slice(0, n);

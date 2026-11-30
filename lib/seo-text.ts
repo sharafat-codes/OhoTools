@@ -11,8 +11,9 @@ export const TITLE_SUFFIX_LENGTH = " · OhoTool".length;
 /**
  * Shortens a description to at most `max` characters without inventing or
  * cutting a sentence in half when it can be avoided: whole sentences are kept
- * while they fit; if even the first sentence is too long, it is cut at a word
- * boundary and ends with an ellipsis.
+ * while they fit. If that would leave a stub (under 60% of `max`, e.g. a short
+ * lead sentence followed by a long one), or even the first sentence is too
+ * long, the text is cut at a word boundary and ends with an ellipsis instead.
  */
 export function clampDescription(text: string, max = META_DESCRIPTION_MAX): string {
   const t = text.replace(/\s+/g, " ").trim();
@@ -21,12 +22,11 @@ export function clampDescription(text: string, max = META_DESCRIPTION_MAX): stri
   const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) ?? [t];
   let out = "";
   for (const s of sentences) {
-    const next = (out + s).trim();
+    const next = out ? `${out} ${s.trim()}` : s.trim();
     if (next.length > max) break;
-    out = next + " ";
+    out = next;
   }
-  out = out.trim();
-  if (out) return out;
+  if (out.length >= max * 0.6) return out;
 
   const cut = t.slice(0, max - 1);
   const space = cut.lastIndexOf(" ");
