@@ -157,7 +157,9 @@ export function ToolShell({
       {category?.name === "Cards & Invitations" && <InvitifyPromo slug={tool.slug} className="mt-8" />}
 
       <p className="mt-4 text-center text-xs text-muted-foreground">
-        {category?.name === "Cards & Invitations"
+        {tool.privacyNote
+          ? tool.privacyNote
+          : category?.name === "Cards & Invitations"
           ? "When you share a card, it is saved on our server so the link works. Sign in to delete it from your dashboard later."
           : tool.serverSide
           ? category?.name === "AI"

@@ -730,6 +730,7 @@ export const extraTools: DevTool[] = [
   },
   {
     slug: "speech-to-text",
+    privacyNote: "OhoTool never receives your audio. Transcription is done by your browser’s speech recognition; Chrome and Edge send the audio to Google’s or Microsoft’s speech service to transcribe it.",
     name: "Speech to Text",
     tagline: "Transcribe your voice to text as you speak — free.",
     description:
@@ -737,7 +738,7 @@ export const extraTools: DevTool[] = [
     keywords: ["speech to text", "voice to text", "voice typing", "dictation online", "transcribe voice", "speech recognition"],
     icon: CaptionsIcon,
     intro:
-      "Turn your speech into text instantly. Pick a language, start speaking, and watch your words appear — then copy or edit the transcript. It uses your browser's built-in speech recognition, so audio is handled on your device.",
+      "Turn your speech into text instantly. Pick a language, start speaking, and watch your words appear — then copy or edit the transcript. It uses your browser's built-in speech recognition, so OhoTool never receives your audio; in Chrome and Edge, the browser sends it to Google's or Microsoft's speech service to transcribe it.",
     steps: [
       "Choose your language and click Start.",
       "Allow microphone access and start speaking.",
@@ -745,7 +746,7 @@ export const extraTools: DevTool[] = [
     ],
     faqs: [
       { q: "Which browsers are supported?", a: "Speech recognition works best in Chrome and Edge (desktop and Android). Firefox and Safari have limited or no support." },
-      { q: "Is my voice sent to your servers?", a: "No — transcription is handled by your browser/operating system, not by us." },
+      { q: "Is my voice sent to your servers?", a: "No — transcription is handled by your browser, not by us. Be aware that Chrome and Edge transcribe by sending the audio to Google's or Microsoft's speech service." },
       { q: "What languages are supported?", a: "Several, including English, Urdu, Hindi, Arabic, Spanish, and French — pick one before you start." },
     ],
     related: ["voice-recorder", "text-to-speech", "word-counter"],

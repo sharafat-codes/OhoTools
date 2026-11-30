@@ -151,6 +151,9 @@ export type DevTool = {
   related: string[]; // slugs
   pro?: boolean; // premium tool — usable free with limits, full with Pro
   serverSide?: boolean; // processed on the server (not in-browser) — e.g. Office conversion
+  /** Overrides the privacy line ToolShell prints under the tool, for tools whose
+   *  data handling the serverSide/category rule would describe wrongly. */
+  privacyNote?: string;
   /** ISO date (YYYY-MM-DD) the page copy was last substantively revised. Emits
    *  schema.org dateModified and a visible "Updated" line. Set it only when the
    *  content genuinely changed — recency is a strong AI-citation signal, and a
@@ -3041,6 +3044,7 @@ const baseDevTools: DevTool[] = [
   },
   {
     slug: "meme-generator",
+    privacyNote: "Your image stays in your browser and is never uploaded. If you use AI caption ideas, the text you type is sent to an AI provider to suggest captions.",
     name: "Meme Generator",
     tagline: "Add captions to an image — or get caption ideas with AI.",
     description:
@@ -3308,6 +3312,7 @@ const baseDevTools: DevTool[] = [
   // --- AI developer tools (single-prompt, Pro-gated with free daily quota) ---
   {
     slug: "regex-generator",
+    privacyNote: "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs.",
     name: "AI Regex Generator",
     tagline: "Turn plain English into a regular expression.",
     description:
@@ -3327,6 +3332,7 @@ const baseDevTools: DevTool[] = [
   },
   {
     slug: "sql-generator",
+    privacyNote: "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs.",
     name: "AI SQL Generator",
     tagline: "Write SQL queries from plain English.",
     description:
@@ -3346,6 +3352,7 @@ const baseDevTools: DevTool[] = [
   },
   {
     slug: "commit-message-generator",
+    privacyNote: "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs.",
     name: "AI Commit Message Generator",
     tagline: "Generate clear commit messages from a diff.",
     description:
@@ -3365,6 +3372,7 @@ const baseDevTools: DevTool[] = [
   },
   {
     slug: "code-explainer",
+    privacyNote: "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs.",
     name: "AI Code Explainer",
     tagline: "Understand what any code does, in plain English.",
     description:
@@ -3384,6 +3392,7 @@ const baseDevTools: DevTool[] = [
   },
   {
     slug: "cron-generator",
+    privacyNote: "Your text is sent to an AI provider to generate the result. We don’t keep it — only a count of your daily runs.",
     name: "AI Cron Expression Generator",
     tagline: "Turn a schedule in plain English into cron.",
     description:
