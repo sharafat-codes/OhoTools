@@ -123,7 +123,7 @@ export default async function Home() {
         logo: `${siteUrl}/logo-icon.png`,
         slogan: siteConfig.tagline,
         foundingDate: "2026",
-        description: `OhoTool is a free platform of ${TOOL_COUNT_LABEL} browser-based tools for PDF, images, audio, video, text, developers, AI writing, and QR codes — private, with no sign-up.`,
+        description: `OhoTool is a platform of ${TOOL_COUNT_LABEL} online tools for PDF, images, audio, video, text, developers, AI writing, and QR codes, plus animated invitation and card makers. Most tools are free and run in the browser without sign-up; the AI tools need a free account, and some converters need Pro.`,
         founder: { "@type": "Person", name: siteConfig.founder },
         sameAs: [siteConfig.social.linkedin, siteConfig.social.facebook],
         knowsAbout: [

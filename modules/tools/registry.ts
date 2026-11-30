@@ -3692,6 +3692,17 @@ export function isThinGeneratedTool(slug: string): boolean {
   return THIN_GENERATED.has(slug);
 }
 
+// Tools that only work with Pro: they call /api/convert/office, which answers
+// 403 for free accounts. Their WebApplication schema must not claim a free
+// (price 0) offer.
+const PRO_ONLY = new Set<string>([
+  "office-to-pdf", "word-to-pdf", "powerpoint-to-pdf", "excel-to-pdf", "html-to-pdf",
+  "pdf-to-word", "pdf-to-pptx", "xlsx-to-csv", "heic-to-jpg", "heic-to-png", "url-to-pdf",
+]);
+export function isProOnlyTool(slug: string): boolean {
+  return PRO_ONLY.has(slug);
+}
+
 /** Exact number of tools. */
 export const TOOL_COUNT = devTools.length;
 /**

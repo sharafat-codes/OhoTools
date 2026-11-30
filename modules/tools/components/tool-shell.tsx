@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRightIcon } from "lucide-react";
 
-import { getTool, getToolCategory, categoryPathForTool, ogImageUrl, TOOL_GUIDES, type DevTool } from "@/modules/tools/registry";
+import { getTool, getToolCategory, categoryPathForTool, ogImageUrl, TOOL_GUIDES, isProOnlyTool, type DevTool } from "@/modules/tools/registry";
 import { posts } from "@/modules/blog";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -67,7 +67,7 @@ export function ToolShell({
         applicationCategory: "UtilitiesApplication",
         operatingSystem: "Web",
         browserRequirements: "Requires JavaScript. Runs in any modern browser.",
-        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        ...(isProOnlyTool(tool.slug) ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
         ...(tool.updated ? { dateModified: tool.updated } : {}),
       },
       {
