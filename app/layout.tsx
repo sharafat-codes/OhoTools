@@ -7,6 +7,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
 import { CookieConsent } from "@/components/cookie-consent";
 import { ImpersonationBanner } from "@/components/impersonation-banner";
+import { GoogleAnalytics } from "@/components/google-analytics";
 
 // Body / UI text — highly legible SaaS standard.
 const inter = Inter({
@@ -127,7 +128,11 @@ var m=document.cookie.match(/(?:^|;\\s*)oho_consent=(granted|denied)/);
 if(m&&m[1]==='granted'){gtag('consent','default',G);}
 else if(m&&m[1]==='denied'){gtag('consent','default',D);}
 else{gtag('consent','default',Object.assign({},D,{region:EEA,wait_for_update:500}));gtag('consent','default',G);}
-gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);`}
+gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);${
+            // GA config is queued here, before any page_view, with automatic
+            // page views off: <GoogleAnalytics> sends sanitized ones (lib/analytics.ts).
+            isLiveSite ? `\ngtag('js',new Date());gtag('config','${GA_ID}',{send_page_view:false});` : ""
+          }`}
         </Script>
 
         <ThemeProvider
@@ -144,20 +149,10 @@ gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);`}
         </ThemeProvider>
         {isLiveSite && (
           <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-              strategy="afterInteractive"
-            />
-            {/* page_location drops the query and hash on /card/ (?d= is the
-               whole card: names, message, photo, event details) and /f/ (the
-               #fragment is the file's decryption key) so neither reaches GA. */}
-            <Script id="ga4-init" strategy="afterInteractive">
-              {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-var p=location.pathname;
-gtag('config', '${GA_ID}', (p.indexOf('/card/')===0||p.indexOf('/f/')===0)?{page_location:location.origin+p}:{});`}
-            </Script>
+            {/* gtag.js + one sanitized page_view per route: shared-card codes,
+               /card/?d= data, Send ids/keys, tokens and card titles (the
+               recipient's name) never reach GA. See lib/analytics.ts. */}
+            <GoogleAnalytics id={GA_ID} />
             {/* No AdSense loader: the site serves no ads (AdSense not approved,
                ADSENSE_ENABLED/ADSTERRA_ENABLED false in components/ad-unit.tsx),
                and the loader cost every visitor ~280 KB of ad script for nothing.
