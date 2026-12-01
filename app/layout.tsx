@@ -8,6 +8,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { CookieConsent } from "@/components/cookie-consent";
 import { ImpersonationBanner } from "@/components/impersonation-banner";
 import { GoogleAnalytics } from "@/components/google-analytics";
+import { gaConfigScript } from "@/lib/analytics";
 
 // Body / UI text — highly legible SaaS standard.
 const inter = Inter({
@@ -129,9 +130,11 @@ if(m&&m[1]==='granted'){gtag('consent','default',G);}
 else if(m&&m[1]==='denied'){gtag('consent','default',D);}
 else{gtag('consent','default',Object.assign({},D,{region:EEA,wait_for_update:500}));gtag('consent','default',G);}
 gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);${
-            // GA config is queued here, before any page_view, with automatic
-            // page views off: <GoogleAnalytics> sends sanitized ones (lib/analytics.ts).
-            isLiveSite ? `\ngtag('js',new Date());gtag('config','${GA_ID}',{send_page_view:false});` : ""
+            // GA config is queued here with the sanitized URL/referrer/title
+            // already set, so GA's own automatic events (site search, scroll)
+            // never see the raw URL. Automatic page views are off;
+            // <GoogleAnalytics> sends sanitized ones (lib/analytics.ts).
+            isLiveSite ? `\n${gaConfigScript(GA_ID)}` : ""
           }`}
         </Script>
 
