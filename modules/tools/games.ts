@@ -149,44 +149,61 @@ export const gameTools: DevTool[] = [
   },
   {
     slug: "spacebar-counter",
-    name: "Spacebar Counter",
-    tagline: "Count your spacebar presses — how many can you hit?",
+    name: "Spacebar Counter & Speed Test",
+    tagline: "Count your spacebar presses — or see how many you can hit in 1 to 60 seconds.",
     description:
-      "Free spacebar counter — count how many times you press the spacebar, or take the timed spacebar speed test. Beat your high score, right in your browser.",
+      "Free spacebar counter and spacebar speed test. Count presses, or take a 1, 5, 10, 15, 30 or 60-second test and get your presses per second. Also spots a double-firing spacebar.",
     keywords: [
       "spacebar counter",
-      "spacebar clicker",
       "spacebar speed test",
       "space bar counter",
-      "how many times can you press spacebar",
       "spacebar test",
+      "how many times can you press spacebar",
+      "spacebar presses per second",
     ],
     icon: SpaceIcon,
     intro:
-      "Count how many times you can press the spacebar. Just start tapping space and the counter climbs — or pick a timed challenge to measure your spacebar speed in presses per second and beat your high score. Use your spacebar on a keyboard, or tap the pad on mobile. Everything runs in your browser.",
+      "Count how many times you press the spacebar, or race the clock. Pick Just count to tally presses with no time limit, or a 1, 5, 10, 15, 30 or 60-second test: the timer starts on your first press and you get your total, your presses per second, and your fastest gap between two presses. Holding the key down doesn't count — only real presses do. If two presses arrive faster than a finger can move, the page warns you that your spacebar may be double-firing. Your best score for each test length is kept in your own browser, and on a phone you can tap the pad instead. Nothing is sent anywhere.",
     steps: [
-      "Choose 'Just count', or a timed challenge from 5 to 60 seconds.",
-      "Click the pad to activate it, then press your spacebar as fast as you can (or tap the pad on mobile).",
-      "Watch the counter climb — in timed mode you'll get your presses per second when time's up.",
+      "Choose Just count, or a timed test from 1 to 60 seconds (5 seconds is the usual challenge).",
+      "Click the pad once to focus it, then press the spacebar as fast as you can — or tap the pad on a phone.",
+      "When time's up, read your presses per second and fastest gap, then Try again or copy your result to challenge a friend.",
     ],
     faqs: [
       {
         q: "How does the spacebar counter work?",
-        a: "Every press of the spacebar adds one to the count. In a timed test the clock starts on your first press and stops automatically, then shows your total presses and your presses per second.",
+        a: "Every press of the spacebar adds one. In a timed test the clock starts on your first press and stops by itself, then shows your total, your presses per second (total ÷ seconds), and the shortest gap between two presses. Holding the key down is ignored, because keyboards repeat a held key automatically and that isn't you pressing it.",
       },
       {
         q: "What is a good spacebar speed?",
-        a: "Most people manage around 5–8 spacebar presses per second in a short burst. You can go faster with techniques like alternating thumbs or drumming your fingers on the bar.",
+        a: "This page rates a timed result like this: under 3.5 presses per second is warming up, 3.5–5 is average, 5–7 is fast, 7–9 is very fast, 9–12 is insane, and 12 or more is superhuman. Compare results from the same test length — a 1-second burst always scores higher than a 60-second run.",
       },
       {
-        q: "Why would I count spacebar presses?",
-        a: "It's a fun speed challenge and a quick way to warm up before gaming — and it's a simple way to confirm your spacebar registers every press without sticking or double-firing.",
+        q: "Which test length should I pick?",
+        a: "5 seconds is the usual challenge and the fairest to compare with friends. 1 second measures pure burst speed and varies a lot between tries. 30 and 60 seconds test stamina — most people slow down as their hand tires. Just count has no timer at all, for when you only want a tally.",
+      },
+      {
+        q: "How can I press the spacebar faster?",
+        a: "Rest your hand so the press comes from the finger or thumb, not the arm, and keep the movement small — the key only needs to travel far enough to register. Some people alternate both thumbs, or drum two or three fingers across the bar. Warm up with a few short tests before trying for a best score.",
+      },
+      {
+        q: "Can this test tell if my spacebar is faulty?",
+        a: "It can catch one common fault. If two presses land less than 25 milliseconds apart — quicker than anyone can lift and press a key again — the page warns that the key may be double-firing (key chatter). To check, switch to Just count and press slowly ten times: the counter should read exactly 10. If it jumps by two on single presses, clean under the keycap or contact the keyboard maker.",
       },
       {
         q: "Does it work on a phone?",
-        a: "Yes. Phones don't have a spacebar, so just tap the pad instead — each tap counts the same as a spacebar press.",
+        a: "Yes. Phones don't have a spacebar, so tap the pad instead — each tap counts as one press. Results on a touchscreen aren't comparable with a keyboard, so compare phone scores with phone scores.",
+      },
+      {
+        q: "Is my score saved?",
+        a: "Your best presses-per-second for each test length is saved in your own browser (local storage) so you can try to beat it later. Nothing is uploaded and there is no account or leaderboard. Copy result puts a one-line summary on your clipboard to share.",
       },
     ],
+    updated: "2026-12-02",
+    explainer: {
+      heading: "How is spacebar speed measured, and why do short tests score higher?",
+      body: "Spacebar speed is your number of presses divided by the length of the test: 40 presses in a 5-second test is 8 presses per second. The timer starts on your first press, so how quickly you react to starting doesn't count against you. Short tests score higher because you can hold your top speed for a second or two but not for a minute, which is why a 1-second result is a burst score and a 60-second result is closer to your steady pace. Only real presses count: when you hold a key, the keyboard repeats it automatically, and those repeats are ignored. The page also records the gap between every pair of presses. The shortest one is shown as your fastest gap, and any gap under 25 milliseconds is flagged, because that is faster than a finger can lift and press the same key again — a sign the switch is double-firing rather than a sign of speed. Everything happens in your browser.",
+    },
     related: ["cps-test", "typing-speed-test", "keyboard-tester"],
   },
   {
