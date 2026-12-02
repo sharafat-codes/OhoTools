@@ -2,7 +2,7 @@
 // keyboard tester). Kept in their own registry module — like conversions.ts and
 // image-formats.ts — so registry.ts stays lean and this viral, low-competition
 // cluster can grow (spacebar counter, aim trainer, typing test) in one place.
-import { MousePointerClickIcon, ZapIcon, KeyboardIcon, SpaceIcon, GaugeIcon } from "lucide-react";
+import { MousePointerClickIcon, ZapIcon, KeyboardIcon, SpaceIcon, GaugeIcon, MouseIcon } from "lucide-react";
 
 import type { DevTool } from "./registry";
 
@@ -205,6 +205,65 @@ export const gameTools: DevTool[] = [
       body: "Spacebar speed is your number of presses divided by the length of the test: 40 presses in a 5-second test is 8 presses per second. The timer starts on your first press, so how quickly you react to starting doesn't count against you. Short tests score higher because you can hold your top speed for a second or two but not for a minute, which is why a 1-second result is a burst score and a 60-second result is closer to your steady pace. Only real presses count: when you hold a key, the keyboard repeats it automatically, and those repeats are ignored. The page also records the gap between every pair of presses. The shortest one is shown as your fastest gap, and any gap under 25 milliseconds is flagged, because that is faster than a finger can lift and press the same key again — a sign the switch is double-firing rather than a sign of speed. Everything happens in your browser.",
     },
     related: ["cps-test", "typing-speed-test", "keyboard-tester"],
+  },
+  {
+    slug: "double-click-test",
+    name: "Mouse Double Click Test",
+    tagline: "Find out if your mouse double-clicks on its own — and which button.",
+    description:
+      "Free mouse double click test for all 5 buttons. See the gap between clicks in ms; a second click under 80 ms is flagged as a faulty, double-clicking switch.",
+    keywords: [
+      "mouse double click test",
+      "double click test",
+      "mouse double clicking",
+      "mouse button test",
+      "test mouse clicks",
+      "mouse switch test",
+    ],
+    icon: MouseIcon,
+    intro:
+      "Check whether your mouse registers one click as two. Click inside the box with each button — left, right, middle, back and forward — then click one button normally twenty or thirty times. Every press is timed against the previous press of the same button, and any second press that arrives faster than the threshold (80 ms by default, adjustable from 30 to 150) is flagged as a likely unintended double click. The log shows the gap and how long you held each click, and each button shows its count and shortest gap, so you can see exactly which switch is misfiring. The right-click menu and Back/Forward are disabled inside the box so they don't interrupt the test. Everything runs in your browser.",
+    steps: [
+      "Click once inside the box with each mouse button to check they all register.",
+      "Pick the button you suspect and click it normally, one click at a time, 20–30 times.",
+      "Look for amber Suspect rows in the log: a second press under the threshold, when you only clicked once, means the switch is double-firing.",
+    ],
+    faqs: [
+      {
+        q: "How does the double click test detect a faulty mouse?",
+        a: "It times every press against the previous press of the same button. A worn switch bounces, so one physical click produces two presses only a few milliseconds apart — far quicker than a person double-clicks on purpose. Any gap under the threshold (80 ms by default) is marked Suspect. Gaps under 500 ms are shown as a normal double click, and longer gaps as single clicks.",
+      },
+      {
+        q: "What threshold should I use?",
+        a: "Keep the default of 80 ms for a normal test. If you click very fast on purpose — jitter or butterfly clicking can put clicks less than 80 ms apart — lower it to 50 or 60 ms so real fast clicks aren't flagged. Raise it only if you want to be stricter. Changing the threshold re-checks the clicks you've already made.",
+      },
+      {
+        q: "Why does my mouse double click when I click once?",
+        a: "Usually the micro-switch under the button is wearing out. Inside a mechanical switch, a metal contact closes when you press; as it ages or oxidises, it can bounce open and shut, and the computer sees two clicks. Dust, a damaged spring, or a mouse whose firmware ignores bounces for too short a time can cause the same symptom.",
+      },
+      {
+        q: "How do I fix a mouse that double clicks?",
+        a: "Start with the easy steps: blow compressed air around the button, update the mouse's firmware, and check its software — some gaming mice let you increase the debounce time, which tells the mouse to ignore bounces. If the mouse is under warranty, a double-clicking switch is a common reason for a replacement. Otherwise the switch can be replaced with a soldering iron, or you can replace the mouse.",
+      },
+      {
+        q: "Will changing the Windows double-click speed fix it?",
+        a: "No. That setting (500 ms by default) only decides how close two clicks must be to count as a double click, for example to open a file. It doesn't stop a faulty switch from sending two clicks, so a mouse that double-fires will keep doing it whatever the setting.",
+      },
+      {
+        q: "Is it the mouse or the computer?",
+        a: "Plug the mouse into another computer, or another mouse into this one, and run the test again. If the double clicks follow the mouse, it's the hardware. If they only happen on one computer, look at that computer's mouse software, macros, or any auto-clicker running in the background.",
+      },
+      {
+        q: "Can I test right-click and the side buttons?",
+        a: "Yes. All five standard buttons are tested: left, middle (pressing the wheel), right, back and forward. Inside the test box the right-click menu is blocked and the side buttons won't navigate the page, so you can press them freely. Some mice have extra buttons that send keystrokes instead of mouse buttons; those won't show here.",
+      },
+    ],
+    updated: "2026-12-02",
+    explainer: {
+      heading: "What counts as an unintended double click, and how is it measured?",
+      body: "When you press a mouse button, two metal contacts inside the switch close. In a healthy switch they close once; in a worn one they can bounce, so the computer receives two presses from a single click. Those two presses arrive only a few milliseconds apart, while a deliberate double click by a person usually takes well over 80 milliseconds. This test uses that difference. Each press is timestamped by your browser and compared with the previous press of the same button; if the gap is under the threshold, 80 ms by default, the press is flagged as Suspect. Gaps under 500 ms, the default double-click time in Windows, are listed as an ordinary double click, and anything longer as a single click. The log also shows how long each click was held. A failing switch often misfires only now and then, so click twenty or thirty times before deciding the mouse is fine. Nothing leaves your browser.",
+    },
+    related: ["cps-test", "keyboard-tester", "spacebar-counter"],
   },
   {
     slug: "typing-speed-test",

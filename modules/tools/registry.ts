@@ -4490,14 +4490,14 @@ export const categoryPages: CategoryPage[] = [
     name: "Games & Tests",
     seoTitle: "Games & Tests",
     seoDescription:
-      "Free browser games and tests — CPS click speed test, reaction time test, keyboard tester, spin the wheel, dice roller, and coin flip. No sign-up, play instantly.",
+      "Free browser games and tests — CPS click speed test, reaction time test, keyboard tester, mouse double click test, spin the wheel, dice roller, and coin flip. No sign-up, play instantly.",
     keywords: ["cps test", "click speed test", "reaction time test", "keyboard tester", "online tests", "browser games"],
     h1: "Games & tests",
     intro:
-      "Quick browser challenges you can play in seconds — measure your click speed (CPS), test your reaction time, and check every key on your keyboard, plus classic randomizers like spin the wheel, dice, and coin flip. Everything runs in your browser, with no sign-up and nothing to install.",
+      "Quick browser challenges you can play in seconds — measure your click speed (CPS), test your reaction time, check every key on your keyboard, and find out if your mouse double-clicks on its own, plus classic randomizers like spin the wheel, dice, and coin flip. Everything runs in your browser, with no sign-up and nothing to install.",
     faqs: [
       { q: "Are these games and tests free?", a: "Yes — every game and test here is completely free, with no account and no limits. Just open one and start." },
-      { q: "Do they work on mobile?", a: "The click speed and reaction tests work great on touchscreens. The keyboard tester needs a physical keyboard, so it's best on a laptop or desktop." },
+      { q: "Do they work on mobile?", a: "The click speed and reaction tests work great on touchscreens. The keyboard tester and the mouse double click test need a physical keyboard or mouse, so they're best on a laptop or desktop." },
       { q: "Are my scores saved?", a: "Your best scores are stored privately on your own device (in your browser), never uploaded — so they're there when you come back to beat them." },
     ],
     toolSlugs: [
@@ -4506,6 +4506,7 @@ export const categoryPages: CategoryPage[] = [
       "typing-speed-test",
       "spacebar-counter",
       "keyboard-tester",
+      "double-click-test",
       "spin-the-wheel",
       "random-picker",
       "coin-flip",
