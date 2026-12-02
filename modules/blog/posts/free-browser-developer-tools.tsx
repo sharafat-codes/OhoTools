@@ -36,17 +36,6 @@ export function Body() {
           <Link href="/tools/json-formatter">JSON Formatter</Link> — beautify, minify, and validate
           JSON with exact error messages.
         </li>
-        <li>
-          <Link href="/tools/json-to-typescript">JSON to TypeScript</Link> — generate types from a
-          sample API response.
-        </li>
-        <li>
-          <Link href="/tools/json-to-csv">JSON ↔ CSV</Link> — convert an array of objects to a
-          spreadsheet and back.
-        </li>
-        <li>
-          <Link href="/tools/text-diff">Text Diff Checker</Link> — compare two blocks line by line.
-        </li>
       </ul>
 
       <h2>Encoding &amp; security</h2>
@@ -81,10 +70,6 @@ export function Body() {
         <li>
           <Link href="/tools/case-converter">Case Converter</Link> — camelCase, snake_case,
           kebab-case, and more.
-        </li>
-        <li>
-          <Link href="/tools/find-replace">Find &amp; Replace</Link> — bulk replace with regex
-          support.
         </li>
         <li>
           <Link href="/tools/number-base-converter">Number Base Converter</Link> — binary, octal,

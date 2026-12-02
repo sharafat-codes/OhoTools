@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-22",
   readingMinutes: 5,
   tags: ["Developer", "JSON"],
-  related: ["json-formatter", "json-to-typescript", "json-to-csv"],
+  related: ["json-formatter"],
 };
 
 export function Body() {
@@ -78,12 +78,6 @@ export function Body() {
       </p>
 
       <h2>Turn JSON into something else</h2>
-      <p>
-        Once your JSON is valid, you can convert it:{" "}
-        <Link href="/tools/json-to-typescript">generate TypeScript types</Link> from a sample
-        response, or <Link href="/tools/json-to-csv">export it to CSV</Link> for a spreadsheet.
-      </p>
-
       <h2>FAQ</h2>
       <h3>Why is my JSON invalid when it looks fine?</h3>
       <p>

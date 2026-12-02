@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-31",
   readingMinutes: 3,
   tags: ["Calculators"],
-  related: ["time-calculator", "date-difference", "age-calculator", "timestamp-converter"],
+  related: ["time-calculator", "age-calculator", "timestamp-converter"],
 };
 
 export function Body() {
@@ -57,9 +57,8 @@ export function Body() {
 
       <h2>Working with dates instead?</h2>
       <p>
-        If you need days rather than hours, the <Link href="/tools/date-difference">Date Difference</Link>{" "}
-        calculator counts days between two dates, and the <Link href="/tools/age-calculator">Age Calculator</Link>{" "}
-        gives an exact age. Browse all the <Link href="/tools/calculators">calculators</Link> in one place.
+        If you need days rather than hours, the <Link href="/tools/age-calculator">Age Calculator</Link>{" "}
+        gives an exact age in years, months, and days. Browse all the <Link href="/tools/calculators">calculators</Link> in one place.
       </p>
 
       <h2>FAQ</h2>

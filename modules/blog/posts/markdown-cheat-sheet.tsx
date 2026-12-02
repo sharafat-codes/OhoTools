@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-08-13",
   readingMinutes: 5,
   tags: ["Developer", "Writing"],
-  related: ["markdown-editor", "markdown-to-html", "markdown-to-pdf"],
+  related: ["markdown-to-html"],
 };
 
 export function Body() {
@@ -30,7 +30,7 @@ export function Body() {
       </p>
       <p>
         Want to try any of these live? Paste them into our{" "}
-        <Link href="/tools/markdown-editor">Markdown editor</Link> and watch them render as you type.
+        <Link href="/tools/markdown-to-html">Markdown to HTML converter</Link> and watch the preview render as you type.
       </p>
 
       <h2>Headings</h2>
@@ -84,13 +84,12 @@ export function Body() {
       <h3>What is GitHub-flavored Markdown?</h3>
       <p>
         A popular Markdown extension that adds tables, task lists, strikethrough, and automatic links — supported
-        by our <Link href="/tools/markdown-editor">editor</Link>.
+        by our <Link href="/tools/markdown-to-html">Markdown converter</Link>.
       </p>
       <h3>How do I turn Markdown into a file?</h3>
       <p>
-        Use the editor&apos;s copy/download buttons, or convert to other formats with{" "}
-        <Link href="/tools/markdown-to-html">Markdown to HTML</Link> and{" "}
-        <Link href="/tools/markdown-to-pdf">Markdown to PDF</Link>.
+        Convert it with{" "}
+        <Link href="/tools/markdown-to-html">Markdown to HTML</Link>, then save the page or print it to PDF from your browser.
       </p>
     </>
   );

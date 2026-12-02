@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-28",
   readingMinutes: 4,
   tags: ["Converters", "Productivity"],
-  related: ["csv-to-xlsx", "xlsx-to-csv", "excel-to-pdf", "json-to-csv"],
+  related: ["csv-to-xlsx", "xlsx-to-csv", "excel-to-pdf"],
 };
 
 export function Body() {

@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-22",
   readingMinutes: 4,
   tags: ["Developer", "Encoding"],
-  related: ["base64", "image-to-base64", "url-encoder"],
+  related: ["base64", "url-encoder"],
 };
 
 export function Body() {
@@ -48,9 +48,7 @@ export function Body() {
       <p>
         Encode or decode text with our{" "}
         <Link href="/tools/base64">Base64 encoder / decoder</Link> — it has full Unicode (UTF-8)
-        support, so emoji and non-English text convert correctly. To embed an image directly in HTML
-        or CSS, use the <Link href="/tools/image-to-base64">image to Base64</Link> tool to get a
-        data URI.
+        support, so emoji and non-English text convert correctly.
       </p>
 
       <h2>Common uses</h2>

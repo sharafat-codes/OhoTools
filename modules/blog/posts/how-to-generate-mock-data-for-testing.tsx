@@ -18,7 +18,7 @@ export const meta: PostMeta = {
   date: "2026-08-21",
   readingMinutes: 5,
   tags: ["Developer"],
-  related: ["mock-data-generator", "json-formatter", "json-to-csv"],
+  related: ["mock-data-generator", "json-formatter"],
 };
 
 export function Body() {
@@ -54,8 +54,7 @@ export function Body() {
           pretty-print it with a <Link href="/tools/json-formatter">JSON formatter</Link>.
         </li>
         <li>
-          <strong>CSV</strong> — best for spreadsheets and database imports. Already have JSON? Convert it with the{" "}
-          <Link href="/tools/json-to-csv">JSON to CSV tool</Link>.
+          <strong>CSV</strong> — best for spreadsheets and database imports.
         </li>
       </ul>
 
@@ -79,8 +78,8 @@ export function Body() {
 
       <h2>Related tools</h2>
       <p>
-        After generating data, you might <Link href="/tools/json-formatter">format and validate the JSON</Link>,{" "}
-        <Link href="/tools/json-to-csv">convert JSON to CSV</Link>, or grab a few{" "}
+        After generating data, you might <Link href="/tools/json-formatter">format and validate the JSON</Link>{" "}
+        or grab a few{" "}
         <Link href="/tools/uuid-generator">UUIDs</Link> for keys.
       </p>
 

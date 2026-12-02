@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-31",
   readingMinutes: 4,
   tags: ["Images", "AI"],
-  related: ["remove-background", "crop-image", "circle-crop", "image-converter"],
+  related: ["remove-background", "circle-crop", "image-converter"],
 };
 
 export function Body() {
@@ -63,8 +63,8 @@ export function Body() {
       <h2>What to do with a transparent PNG</h2>
       <p>
         Once the background is gone you can place the subject on any color, add it to a thumbnail, or build a
-        product mockup. You might also want to <Link href="/tools/crop-image">crop it</Link> to the right
-        shape, make a round <Link href="/tools/circle-crop">avatar</Link>, or{" "}
+        product mockup. You might also want to make a round{" "}
+        <Link href="/tools/circle-crop">avatar</Link> or{" "}
         <Link href="/tools/image-converter">convert it</Link> to another format. Browse all the{" "}
         <Link href="/tools/image-editing">image editing tools</Link> in one place.
       </p>

@@ -3,13 +3,13 @@
 // own module per the split-registry convention so registry.ts stays lean.
 import {
   CalculatorIcon, Volume2Icon, BabyIcon, HomeIcon, NetworkIcon,
-  CalendarClockIcon, GraduationCapIcon, FileTextIcon, BarcodeIcon, BanknoteIcon,
+  CalendarClockIcon, GraduationCapIcon, BarcodeIcon, BanknoteIcon,
   CakeIcon, GemIcon, HeartIcon, WineIcon, MoonStarIcon, SparklesIcon, FileCheck2Icon,
-  ServerIcon, DatabaseIcon, FingerprintIcon, TableIcon, GitBranchIcon, BracesIcon, LinkIcon,
+  ServerIcon, DatabaseIcon, TableIcon, GitBranchIcon, BracesIcon,
   MicIcon, CaptionsIcon, PenToolIcon, SigmaIcon, ReceiptIcon, VideoIcon, SpellCheckIcon,
-  SheetIcon, NewspaperIcon, Share2Icon, BookOpenIcon,
+  SheetIcon, Share2Icon, BookOpenIcon,
   TerminalIcon, RulerIcon, BotIcon, FileCogIcon,
-  MegaphoneIcon, PlayCircleIcon, TagIcon, MessageSquareIcon, MailIcon,
+  PlayCircleIcon, MessageSquareIcon,
   TreePineIcon, PartyPopperIcon, ListOrderedIcon,
 } from "lucide-react";
 
@@ -74,36 +74,6 @@ export const extraTools: DevTool[] = [
       { q: "Is my text uploaded?", a: "No — the speech is generated on your own device, so your text never leaves your browser." },
     ],
     related: ["online-notepad", "word-counter", "ai-summarizer"],
-  },
-  {
-    slug: "due-date-calculator",
-    name: "Due Date Calculator",
-    tagline: "Estimate your pregnancy due date and how far along you are.",
-    description:
-      "Free due date calculator — estimate your pregnancy due date from your last period, conception, or IVF transfer, plus how far along you are and your trimester.",
-    keywords: [
-      "due date calculator",
-      "pregnancy calculator",
-      "pregnancy due date",
-      "how far along am i",
-      "estimated due date",
-      "gestational age calculator",
-    ],
-    icon: BabyIcon,
-    intro:
-      "Estimate your baby's due date and see how far along you are. Calculate from the first day of your last period (with an adjustable cycle length), your conception date, or an IVF transfer — and get your estimated due date, current gestational age in weeks and days, trimester, and conception date. Everything is worked out in your browser.",
-    steps: [
-      "Choose your method — last period, conception date, or IVF transfer.",
-      "Enter the relevant date (and your cycle length if using last period).",
-      "See your estimated due date, how far along you are, and your trimester.",
-    ],
-    faqs: [
-      { q: "How is the due date calculated?", a: "The classic method (Naegele's rule) adds 280 days — 40 weeks — to the first day of your last menstrual period, adjusted for your cycle length. Conception and IVF methods count forward from those dates instead." },
-      { q: "How accurate is it?", a: "It's a standard estimate; only about 1 in 20 babies arrive exactly on the due date. Your doctor may adjust the date after an ultrasound." },
-      { q: "What if my cycle isn't 28 days?", a: "Enter your average cycle length and the calculation adjusts the due date accordingly, since ovulation timing shifts with cycle length." },
-      { q: "Is my information private?", a: "Yes — everything is calculated locally in your browser and nothing is stored or uploaded." },
-    ],
-    related: ["age-calculator", "date-difference", "bmi-calculator"],
   },
   {
     slug: "mortgage-calculator",
@@ -192,7 +162,7 @@ export const extraTools: DevTool[] = [
       { q: "Does it keep counting if I close the tab?", a: "Yes — the countdown is based on the real calendar date and time, so whenever you reopen it, it shows the correct time remaining." },
       { q: "Can I count down to New Year or Christmas?", a: "Yes — use the presets, or set any date such as a birthday, wedding, exam, or product launch." },
     ],
-    related: ["countdown-timer", "date-difference", "age-calculator"],
+    related: ["countdown-timer", "age-calculator"],
   },
   {
     slug: "final-grade-calculator",
@@ -221,34 +191,6 @@ export const extraTools: DevTool[] = [
       { q: "What if the needed score is negative?", a: "That means you've already secured your target — even a zero on the final keeps you at or above your goal." },
     ],
     related: ["gpa-calculator", "percentage-calculator", "scientific-calculator"],
-  },
-  {
-    slug: "markdown-editor",
-    name: "Markdown Editor",
-    tagline: "Write Markdown with a live preview — copy the HTML instantly.",
-    description:
-      "Free online Markdown editor with live preview. Write Markdown and see it rendered instantly, then copy the HTML or download it. Private — runs in your browser.",
-    keywords: [
-      "markdown editor",
-      "online markdown editor",
-      "markdown live preview",
-      "markdown previewer",
-      "markdown editor online",
-    ],
-    icon: FileTextIcon,
-    intro:
-      "Write Markdown on the left and see it rendered live on the right — great for README files, notes, and documentation. Copy the generated HTML, or download your work as a .md or .html file. Everything runs in your browser, so your text stays private.",
-    steps: [
-      "Type or paste Markdown into the editor.",
-      "Watch the formatted preview update as you type.",
-      "Copy the HTML, or download your Markdown or HTML file.",
-    ],
-    faqs: [
-      { q: "Which Markdown features are supported?", a: "Standard and GitHub-flavored Markdown — headings, bold and italic, lists, links, images, code blocks, blockquotes, and tables." },
-      { q: "Is my text uploaded?", a: "No — the Markdown is rendered locally in your browser and never sent to a server." },
-      { q: "Can I get the HTML out?", a: "Yes — copy the rendered HTML with one click, or download it as an .html file (or save the raw Markdown as .md)." },
-    ],
-    related: ["markdown-to-html", "markdown-to-pdf", "html-to-markdown"],
   },
   {
     slug: "barcode-generator",
@@ -593,30 +535,7 @@ export const extraTools: DevTool[] = [
       { q: "Is anything uploaded?", a: "No — data is generated entirely in your browser and never sent to a server." },
       { q: "How many rows can I generate?", a: "Up to 200 rows at a time — generate again for more." },
     ],
-    related: ["json-formatter", "json-to-csv", "uuid-generator"],
-  },
-  {
-    slug: "user-agent-parser",
-    name: "User Agent Parser",
-    tagline: "See and decode any browser user-agent string.",
-    description:
-      "Free user-agent parser — see your own user agent and decode any UA string into browser, OS, device, and rendering engine. Runs in your browser.",
-    keywords: ["user agent parser", "what is my user agent", "parse user agent", "user agent string", "my browser user agent", "ua parser"],
-    icon: FingerprintIcon,
-    intro:
-      "See your own browser's user-agent string and decode any user agent into its parts — browser and version, operating system, rendering engine, and device type. Paste any UA string to parse it. Everything runs in your browser.",
-    steps: [
-      "Your user agent is shown and parsed automatically.",
-      "Or paste any user-agent string to decode it.",
-      "Read the browser, OS, engine, and device type.",
-    ],
-    faqs: [
-      { q: "What is a user agent?", a: "A user-agent string is text your browser sends with every request, identifying the browser, version, operating system, and device." },
-      { q: "What is my user agent?", a: "It's shown at the top of this tool — your browser's exact user-agent string, parsed into browser, OS, engine, and device." },
-      { q: "Can user agents be faked?", a: "Yes — user-agent strings can be spoofed or changed, so treat parsed results as a best-effort guess." },
-      { q: "Is my data sent anywhere?", a: "No — parsing happens entirely in your browser; nothing is uploaded." },
-    ],
-    related: ["what-is-my-ip", "http-status-codes"],
+    related: ["json-formatter", "uuid-generator"],
   },
   {
     slug: "ascii-table",
@@ -638,7 +557,7 @@ export const extraTools: DevTool[] = [
       { q: "What are control characters?", a: "Codes 0–31 and 127 are non-printing control characters — like tab (9), line feed (10), and carriage return (13) — used to control text flow, not display glyphs." },
       { q: "What's the difference between ASCII and Unicode?", a: "ASCII covers 128 characters (0–127). Unicode is a superset that covers virtually every character in every language; the first 128 Unicode code points match ASCII." },
     ],
-    related: ["number-base-converter", "text-to-binary", "html-entities"],
+    related: ["number-base-converter", "text-to-binary"],
   },
   {
     slug: "gitignore-generator",
@@ -682,29 +601,7 @@ export const extraTools: DevTool[] = [
       { q: "Is my data uploaded?", a: "No — the conversion happens entirely in your browser; nothing is sent to a server." },
       { q: "What if my CSV has no header row?", a: "Turn off 'First row is headers' and you'll get a JSON array of arrays instead of objects." },
     ],
-    related: ["json-to-csv", "json-formatter", "csv-to-xlsx"],
-  },
-  {
-    slug: "url-parser",
-    name: "URL Parser",
-    tagline: "Break a URL into its parts and query params.",
-    description:
-      "Free URL parser — paste a URL to break it into protocol, host, port, path, query parameters, and hash. Runs entirely in your browser.",
-    keywords: ["url parser", "parse url", "url components", "query string parser", "url breakdown", "url query parameters"],
-    icon: LinkIcon,
-    intro:
-      "Paste any URL to see its parts laid out — protocol, host, port, path, query string, and hash — plus a table of every query parameter. Handy for debugging links, redirects, and API requests. Everything runs in your browser.",
-    steps: [
-      "Paste a URL.",
-      "See it broken into protocol, host, path, query, and hash.",
-      "Read each query parameter in the table below.",
-    ],
-    faqs: [
-      { q: "What are query parameters?", a: "They're the key=value pairs after the ? in a URL (e.g. ?q=hello&lang=en), used to pass data to a page or API." },
-      { q: "Does the URL need a protocol?", a: "Yes — include https:// (or another protocol) so the URL can be parsed. Bare domains like example.com won't parse on their own." },
-      { q: "Is anything sent to a server?", a: "No — parsing happens entirely in your browser." },
-    ],
-    related: ["url-encoder", "utm-builder", "what-is-my-ip"],
+    related: ["json-formatter", "csv-to-xlsx"],
   },
   {
     slug: "voice-recorder",
@@ -771,7 +668,7 @@ export const extraTools: DevTool[] = [
       { q: "Is anything uploaded?", a: "No — your signature is drawn and exported entirely in your browser." },
       { q: "Can I use it to sign a PDF?", a: "Yes — download the PNG, then add it with our sign-PDF tool or any PDF editor." },
     ],
-    related: ["sign-pdf", "crop-image", "add-text-to-image"],
+    related: ["sign-pdf", "add-text-to-image"],
   },
   {
     slug: "sales-tax-calculator",
@@ -860,7 +757,7 @@ export const extraTools: DevTool[] = [
       { q: "Why can't it see my camera?", a: "Make sure you allowed camera permission, that no other app (Zoom, Teams, etc.) is using the camera, and that you're on a secure (https) connection." },
       { q: "Can I test a specific camera?", a: "It uses your default camera. Switch your system's default camera, then reload and start again to test another one." },
     ],
-    related: ["mic-test", "screen-recorder", "voice-recorder"],
+    related: ["mic-test", "voice-recorder"],
   },
   {
     slug: "mic-test",
@@ -918,7 +815,7 @@ export const extraTools: DevTool[] = [
       { q: "Can it write amounts for cheques?", a: "Yes — the Currency tab writes amounts as dollars and cents (e.g. 'One thousand two hundred thirty-four dollars and fifty-six cents')." },
       { q: "Is my input sent anywhere?", a: "No — the conversion happens entirely in your browser; nothing is uploaded." },
     ],
-    related: ["percentage-calculator", "roman-numeral", "number-base-converter"],
+    related: ["percentage-calculator", "number-base-converter"],
   },
   {
     slug: "love-calculator",
@@ -977,36 +874,6 @@ export const extraTools: DevTool[] = [
       { q: "Is it free?", a: "You get a set number of free AI runs each day; go Pro for unlimited use." },
     ],
     related: ["sql-generator", "regex-generator", "csv-to-xlsx"],
-    serverSide: true,
-  },
-  {
-    slug: "blog-post-generator",
-    name: "AI Blog Post Generator",
-    tagline: "Turn a topic into a structured draft blog post.",
-    description:
-      "Free AI blog post generator — enter a topic and get a structured draft with a title, intro, subheadings, and conclusion. Free daily runs; Pro for unlimited long-form.",
-    keywords: [
-      "ai blog post generator",
-      "blog post generator",
-      "ai article writer",
-      "blog writer ai",
-      "write a blog post with ai",
-      "content generator",
-    ],
-    icon: NewspaperIcon,
-    intro:
-      "Beat the blank page. Give the AI your topic (and any angle or key points) and get a structured first draft — title, introduction, subheadings, and a conclusion — that you can edit into your own voice. Great for outlines and drafts; always review and fact-check before publishing. Free daily runs; Pro removes the limit.",
-    steps: [
-      "Enter your topic and any key points or angle.",
-      "Choose a tone and length.",
-      "Generate, then edit the draft into your own voice.",
-    ],
-    faqs: [
-      { q: "Should I publish the output as-is?", a: "Treat it as a first draft — edit for accuracy and voice, and verify any facts. AI drafts are a starting point, not a finished article." },
-      { q: "Can it write long posts?", a: "Yes — choose the long option. Very long articles are best generated section by section for quality." },
-      { q: "Is it free?", a: "You get a set number of free AI runs each day; go Pro for unlimited use." },
-    ],
-    related: ["headline-generator", "ai-paraphraser", "ai-summarizer", "faq-generator"],
     serverSide: true,
   },
   {
@@ -1096,7 +963,7 @@ export const extraTools: DevTool[] = [
       { q: "Is my command sent to a server?", a: "No — parsing and code generation happen entirely in your browser, so your API URLs and tokens stay on your device." },
       { q: "Can it convert to other languages?", a: "Right now it outputs JavaScript (fetch) and Python (requests) — the two most requested. More languages may be added." },
     ],
-    related: ["json-formatter", "url-parser", "jwt-decoder"],
+    related: ["json-formatter", "jwt-decoder"],
   },
   {
     slug: "json-to-schema",
@@ -1125,7 +992,7 @@ export const extraTools: DevTool[] = [
       { q: "Are all fields marked required?", a: "Yes — from a single example, every present key is treated as required. Edit the generated 'required' array to make fields optional." },
       { q: "Is my data uploaded?", a: "No — the schema is generated entirely in your browser; nothing is sent to a server." },
     ],
-    related: ["json-formatter", "json-to-typescript", "mock-data-generator"],
+    related: ["json-formatter", "mock-data-generator"],
   },
   {
     slug: "px-rem-converter",
@@ -1154,7 +1021,7 @@ export const extraTools: DevTool[] = [
       { q: "Why convert px to rem?", a: "Using rem lets your layout scale with the user's browser font-size setting, which is better for accessibility and responsive design than fixed pixels." },
       { q: "What root font size should I use?", a: "16px is the browser default and the safest choice. Change it here only if you've set a different font-size on your html element." },
     ],
-    related: ["css-gradient-generator", "color-converter", "aspect-ratio-calculator"],
+    related: ["color-converter", "aspect-ratio-calculator"],
   },
   {
     slug: "robots-txt-generator",
@@ -1184,7 +1051,7 @@ export const extraTools: DevTool[] = [
       { q: "Does Disallow hide a page from Google?", a: "Not reliably — Disallow asks crawlers not to fetch a page, but a blocked URL can still be indexed if linked elsewhere. To keep a page out of results, use a noindex meta tag or header instead." },
       { q: "Should I add my sitemap?", a: "Yes — adding a Sitemap: line helps search engines discover all your pages, which is good for indexing." },
     ],
-    related: ["meta-tag-generator", "utm-builder", "favicon-generator"],
+    related: ["meta-tag-generator", "utm-builder"],
   },
   {
     slug: "json-toml",
@@ -1213,37 +1080,7 @@ export const extraTools: DevTool[] = [
       { q: "Why won't my JSON convert to TOML?", a: "TOML requires a top-level object (a table). If your JSON is an array or a single value, wrap it in an object first — for example { \"items\": [...] }." },
       { q: "Is my data uploaded?", a: "No — the conversion runs entirely in your browser; nothing is sent to a server." },
     ],
-    related: ["json-yaml", "json-formatter", "json-xml"],
-  },
-  {
-    slug: "ad-copy-generator",
-    name: "AI Ad Copy Generator",
-    tagline: "Write high-converting ad copy for Google, Facebook & more.",
-    description:
-      "Free AI ad copy generator — describe your product and get high-converting ad headlines and descriptions for Google, Facebook, Instagram, or LinkedIn. Free daily; Pro unlimited.",
-    keywords: [
-      "ad copy generator",
-      "ai ad copy",
-      "google ads copy generator",
-      "facebook ad copy",
-      "ad headline generator",
-      "advertising copy",
-    ],
-    icon: MegaphoneIcon,
-    intro:
-      "Turn a product description into ad copy that converts. Tell the AI what you're advertising and the platform, and get several headline-and-description variations tuned to that channel — ready to test in your campaigns. Everyone gets free daily runs; Pro removes the cap.",
-    steps: [
-      "Describe your product or service and the offer.",
-      "Pick the platform (Google, Facebook, Instagram, LinkedIn) and tone.",
-      "Generate variations and A/B test the best ones.",
-    ],
-    faqs: [
-      { q: "Which platforms are supported?", a: "Google, Facebook, Instagram, and LinkedIn — each gets copy suited to that channel's style and typical length." },
-      { q: "Should I edit the copy?", a: "Yes — treat it as strong first drafts. Review claims, add your specifics, and A/B test variations for the best results." },
-      { q: "Is it free?", a: "You get a set number of free AI runs each day; go Pro for unlimited use." },
-    ],
-    related: ["headline-generator", "product-description-generator", "meta-description-generator"],
-    serverSide: true,
+    related: ["json-formatter", "json-xml"],
   },
   {
     slug: "youtube-title-generator",
@@ -1276,36 +1113,6 @@ export const extraTools: DevTool[] = [
     serverSide: true,
   },
   {
-    slug: "meta-description-generator",
-    name: "AI Meta Description Generator",
-    tagline: "Write SEO meta descriptions that get clicks.",
-    description:
-      "Free AI meta description generator — enter your page topic and get compelling, under-155-character meta descriptions that include your keyword and drive clicks. Free daily; Pro unlimited.",
-    keywords: [
-      "meta description generator",
-      "ai meta description",
-      "seo meta description",
-      "meta description writer",
-      "meta description length",
-      "serp description",
-    ],
-    icon: TagIcon,
-    intro:
-      "Write meta descriptions that earn clicks from search results. Describe your page and the AI generates several options — each under 155 characters, keyword-aware, and written to entice searchers. Free daily runs; Pro removes the limit.",
-    steps: [
-      "Describe your page's topic or paste its content.",
-      "Generate 3 meta-description options.",
-      "Copy the best one into your page's <meta name=\"description\">.",
-    ],
-    faqs: [
-      { q: "How long should a meta description be?", a: "Around 150–155 characters so it isn't truncated in search results. Each option here is written to fit." },
-      { q: "Does it help SEO?", a: "Meta descriptions don't directly change rankings, but a compelling one improves click-through rate, which matters." },
-      { q: "Is it free?", a: "You get a set number of free AI runs each day; go Pro for unlimited use." },
-    ],
-    related: ["meta-tag-generator", "headline-generator", "faq-generator"],
-    serverSide: true,
-  },
-  {
     slug: "review-response-generator",
     name: "AI Review Response Generator",
     tagline: "Reply to customer reviews professionally in seconds.",
@@ -1333,36 +1140,6 @@ export const extraTools: DevTool[] = [
       { q: "Is it free?", a: "You get a set number of free AI runs each day; go Pro for unlimited use." },
     ],
     related: ["ai-email-writer", "faq-generator", "caption-generator"],
-    serverSide: true,
-  },
-  {
-    slug: "cold-email-generator",
-    name: "AI Cold Email Generator",
-    tagline: "Write cold outreach emails that get replies.",
-    description:
-      "Free AI cold email generator — describe your product and prospect and get a personalized cold outreach email with a subject line and clear call to action. Free daily; Pro unlimited.",
-    keywords: [
-      "cold email generator",
-      "ai cold email",
-      "cold outreach email",
-      "sales email generator",
-      "cold email template",
-      "b2b email writer",
-    ],
-    icon: MailIcon,
-    intro:
-      "Write cold emails that actually get opened and answered. Describe what you're offering and who you're reaching, and the AI writes a personalized email with a specific subject line, a value proposition tied to the prospect's needs, and a low-friction call to action — no spammy hype. Free daily runs; Pro removes the cap.",
-    steps: [
-      "Describe your product/service and the prospect.",
-      "Pick a tone and length.",
-      "Generate, personalize the details, and send.",
-    ],
-    faqs: [
-      { q: "Will it sound spammy?", a: "No — it avoids hype and false urgency and focuses on a clear, relevant value proposition, which is what gets replies." },
-      { q: "Can I set the length?", a: "Yes — choose short for a punchy first-touch email or longer when you need more context." },
-      { q: "Is it free?", a: "You get a set number of free AI runs each day; go Pro for unlimited use." },
-    ],
-    related: ["ai-email-writer", "cover-letter-generator", "product-description-generator"],
     serverSide: true,
   },
   {

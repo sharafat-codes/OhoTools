@@ -23,7 +23,6 @@ import * as compressImageGuide from "./posts/how-to-compress-an-image";
 import * as imageToWebpGuide from "./posts/how-to-convert-image-to-webp";
 import * as sendLargeFilesGuide from "./posts/how-to-send-large-files-for-free";
 import * as passwordProtectGuide from "./posts/how-to-password-protect-a-file";
-import * as cropImageGuide from "./posts/how-to-crop-an-image-online";
 import * as audioToMp3Guide from "./posts/how-to-convert-audio-to-mp3";
 import * as removeNoiseGuide from "./posts/how-to-remove-background-noise-from-audio";
 import * as csvToExcelGuide from "./posts/how-to-convert-csv-to-excel";
@@ -37,18 +36,12 @@ import * as pomodoroGuide from "./posts/what-is-the-pomodoro-technique";
 import * as removeBgGuide from "./posts/how-to-remove-image-background";
 import * as unlockPdfGuide from "./posts/how-to-unlock-a-pdf";
 import * as protectPdfGuide from "./posts/how-to-password-protect-a-pdf";
-import * as svgToPngGuide from "./posts/how-to-convert-svg-to-png";
 import * as scanQrGuide from "./posts/how-to-scan-a-qr-code";
-import * as minifyGuide from "./posts/how-to-minify-css-javascript-html";
-import * as imageToSvgGuide from "./posts/how-to-convert-image-to-svg";
 import * as memeGuide from "./posts/how-to-make-a-meme";
 import * as timeCalcGuide from "./posts/how-to-add-and-subtract-time";
 import * as jsonXmlGuide from "./posts/how-to-convert-json-to-xml";
-import * as mdToPdfGuide from "./posts/how-to-convert-markdown-to-pdf";
-import * as colorPickerGuide from "./posts/how-to-get-hex-color-from-image";
 import * as typingSpeedGuide from "./posts/what-is-a-good-typing-speed";
 import * as cpsGuide from "./posts/what-is-a-good-cps";
-import * as dueDateGuide from "./posts/how-to-calculate-your-due-date";
 import * as mortgageGuide from "./posts/how-to-calculate-a-mortgage-payment";
 import * as ipGuide from "./posts/what-is-my-ip-address";
 import * as wordFreqGuide from "./posts/how-to-count-word-frequency";
@@ -138,7 +131,6 @@ const modules: BlogPost[] = [
   imageToWebpGuide,
   sendLargeFilesGuide,
   passwordProtectGuide,
-  cropImageGuide,
   audioToMp3Guide,
   removeNoiseGuide,
   csvToExcelGuide,
@@ -152,18 +144,12 @@ const modules: BlogPost[] = [
   removeBgGuide,
   unlockPdfGuide,
   protectPdfGuide,
-  svgToPngGuide,
   scanQrGuide,
-  minifyGuide,
-  imageToSvgGuide,
   memeGuide,
   timeCalcGuide,
   jsonXmlGuide,
-  mdToPdfGuide,
-  colorPickerGuide,
   typingSpeedGuide,
   cpsGuide,
-  dueDateGuide,
   mortgageGuide,
   ipGuide,
   wordFreqGuide,

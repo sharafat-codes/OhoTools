@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-08-13",
   readingMinutes: 4,
   tags: ["Text", "SEO"],
-  related: ["word-frequency", "word-counter", "text-diff"],
+  related: ["word-frequency", "word-counter"],
 };
 
 export function Body() {
@@ -53,8 +53,7 @@ export function Body() {
       <h2>From counting to editing</h2>
       <p>
         Once you know your most-used words, tighten the draft: check the overall length with the{" "}
-        <Link href="/tools/word-counter">word counter</Link>, or compare two versions side by side with the{" "}
-        <Link href="/tools/text-diff">text diff tool</Link>.
+        <Link href="/tools/word-counter">word counter</Link>.
       </p>
 
       <h2>FAQ</h2>

@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-23",
   readingMinutes: 3,
   tags: ["Files", "Security"],
-  related: ["sign-pdf", "watermark-pdf", "compress-pdf"],
+  related: ["sign-pdf", "compress-pdf"],
 };
 
 export function Body() {
@@ -57,8 +57,7 @@ export function Body() {
       <h2>Related: document handling</h2>
       <p>
         For documents you share often, you might also want to{" "}
-        <Link href="/tools/sign-pdf">sign a PDF</Link>,{" "}
-        <Link href="/tools/watermark-pdf">add a watermark</Link>, or{" "}
+        <Link href="/tools/sign-pdf">sign a PDF</Link> or{" "}
         <Link href="/tools/compress-pdf">compress it</Link> before sending.
       </p>
 

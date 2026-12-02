@@ -1,24 +1,21 @@
-import Link from "next/link";
-
 import type { PostMeta } from "@/modules/blog";
 
 export const meta: PostMeta = {
   slug: "how-to-write-a-meta-description",
   title: "How to Write a Meta Description (With Examples)",
   description:
-    "What a meta description is, the ideal length, how to write one that earns clicks, and common mistakes — plus a free AI meta description generator.",
+    "What a meta description is, the ideal length, how to write one that earns clicks, and common mistakes.",
   keywords: [
     "how to write a meta description",
     "meta description length",
     "meta description examples",
-    "meta description generator",
     "seo meta description",
     "what is a meta description",
   ],
   date: "2026-09-10",
   readingMinutes: 3,
   tags: ["Web & SEO", "AI"],
-  related: ["meta-description-generator", "meta-tag-generator", "headline-generator"],
+  related: ["meta-tag-generator", "headline-generator"],
 };
 
 export function Body() {
@@ -28,12 +25,6 @@ export function Body() {
         A meta description is the snippet of text shown under your page title in search results. It
         doesn&apos;t directly change your ranking — but a good one improves click-through rate, which does
         matter. Here&apos;s how to write one that earns the click.
-      </p>
-
-      <h2>Generate one instantly</h2>
-      <p>
-        Describe your page in the <Link href="/tools/meta-description-generator">AI Meta Description Generator</Link>{" "}
-        and get several options, each under 155 characters and keyword-aware.
       </p>
 
       <h2>The rules</h2>

@@ -1,0 +1,58 @@
+// Pages removed in the Dec 2026 focus prune (batch 1): tools with 0-2 views in
+// 90 days and no Google clicks, plus the how-to posts that only explained those
+// tools. Each one 301s to its category page so old links and bookmarks still
+// land somewhere useful. Read by next.config.ts. Don't re-add a slug here
+// without removing its redirect.
+export const REMOVED_TOOLS: Record<string, string> = {
+  "html-entities": "/tools/converters",
+  "json-to-csv": "/tools/converters",
+  "image-to-base64": "/tools/converters",
+  "roman-numeral": "/tools/converters",
+  "json-yaml": "/tools/converters",
+  "svg-to-png": "/tools/converters",
+  "html-to-markdown": "/tools/converters",
+  "markdown-to-pdf": "/tools/converters",
+  "image-to-svg": "/tools/converters",
+  "currency-converter": "/tools/converters",
+  "cron-explainer": "/tools/developer",
+  "json-to-typescript": "/tools/developer",
+  "credit-card-validator": "/tools/developer",
+  "svg-optimizer": "/tools/developer",
+  "css-minifier": "/tools/developer",
+  "js-minifier": "/tools/developer",
+  "markdown-editor": "/tools/developer",
+  "user-agent-parser": "/tools/developer",
+  "url-parser": "/tools/developer",
+  "random-string": "/tools/generators",
+  "css-gradient-generator": "/tools/generators",
+  "box-shadow-generator": "/tools/generators",
+  "color-shades-generator": "/tools/generators",
+  "ascii-art-generator": "/tools/generators",
+  "text-diff": "/tools/text",
+  "line-sorter": "/tools/text",
+  "find-replace": "/tools/text",
+  "text-repeater": "/tools/text",
+  "fancy-text-generator": "/tools/text",
+  "blog-post-generator": "/tools/ai",
+  "ad-copy-generator": "/tools/ai",
+  "meta-description-generator": "/tools/ai",
+  "cold-email-generator": "/tools/ai",
+  "crop-image": "/tools/image-editing",
+  "image-to-ico": "/tools/image-editing",
+  "color-picker-from-image": "/tools/image-editing",
+  "date-difference": "/tools/calculators",
+  "due-date-calculator": "/tools/calculators",
+  "watermark-pdf": "/tools/pdf",
+  "favicon-generator": "/tools/web-seo",
+  "screen-recorder": "/tools/video",
+};
+
+export const REMOVED_POSTS: Record<string, string> = {
+  "how-to-convert-svg-to-png": "/tools/converters",
+  "how-to-convert-image-to-svg": "/tools/converters",
+  "how-to-convert-markdown-to-pdf": "/tools/converters",
+  "how-to-crop-an-image-online": "/tools/image-editing",
+  "how-to-get-hex-color-from-image": "/tools/image-editing",
+  "how-to-minify-css-javascript-html": "/tools/developer",
+  "how-to-calculate-your-due-date": "/tools/calculators",
+};

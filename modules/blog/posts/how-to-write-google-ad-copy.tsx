@@ -1,24 +1,21 @@
-import Link from "next/link";
-
 import type { PostMeta } from "@/modules/blog";
 
 export const meta: PostMeta = {
   slug: "how-to-write-google-ad-copy",
   title: "How to Write Google Ad Copy That Converts",
   description:
-    "The structure of a high-converting ad — headline, benefit, and call to action — with examples and mistakes to avoid, plus a free AI ad copy generator.",
+    "The structure of a high-converting ad — headline, benefit, and call to action — with examples and mistakes to avoid.",
   keywords: [
     "how to write google ad copy",
     "ad copy tips",
     "google ads copy",
     "high converting ad copy",
-    "ad copy generator",
     "ppc copywriting",
   ],
   date: "2026-09-10",
   readingMinutes: 4,
   tags: ["Marketing", "AI"],
-  related: ["ad-copy-generator", "headline-generator", "product-description-generator"],
+  related: ["headline-generator", "product-description-generator"],
 };
 
 export function Body() {
@@ -27,13 +24,6 @@ export function Body() {
       <p>
         Great ad copy does one job: get the right person to click. That means leading with a benefit, being
         specific, and giving a clear next step — all within tight character limits. Here&apos;s how.
-      </p>
-
-      <h2>Generate variations fast</h2>
-      <p>
-        Describe your product in the <Link href="/tools/ad-copy-generator">AI Ad Copy Generator</Link>, pick
-        your platform, and get several headline-and-description variations to test — a much faster start than a
-        blank editor.
       </p>
 
       <h2>The anatomy of a converting ad</h2>
@@ -61,7 +51,7 @@ export function Body() {
 
       <h2>FAQ</h2>
       <h3>How many ad variations should I test?</h3>
-      <p>Start with 3 and let the platform optimize. The generator gives you several at once to A/B test.</p>
+      <p>Start with 3 and let the platform optimize.</p>
       <h3>Does it work for Facebook and LinkedIn too?</h3>
       <p>Yes — choose the platform in the tool and the copy is tuned to that channel&apos;s style and limits.</p>
     </>

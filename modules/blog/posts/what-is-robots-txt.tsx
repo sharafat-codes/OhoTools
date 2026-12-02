@@ -18,7 +18,7 @@ export const meta: PostMeta = {
   date: "2026-09-10",
   readingMinutes: 4,
   tags: ["Web & SEO"],
-  related: ["robots-txt-generator", "meta-tag-generator", "favicon-generator"],
+  related: ["robots-txt-generator", "meta-tag-generator"],
 };
 
 export function Body() {

@@ -10,12 +10,9 @@ import {
   ImageUpscaleIcon,
   KeyRoundIcon,
   LockKeyholeIcon,
-  MonitorIcon,
   ShuffleIcon,
-  TerminalIcon,
   TrendingUpIcon,
   TypeIcon,
-  TypeOutlineIcon,
   WeightIcon,
   CaseSensitiveIcon,
   FileKey2Icon,
@@ -27,44 +24,32 @@ import {
   RegexIcon,
   CalculatorIcon,
   TagIcon,
-  DiffIcon,
   QrCodeIcon,
   CodeXmlIcon,
   FileSpreadsheetIcon,
-  ImageIcon,
-  ArrowDownUpIcon,
   CalendarClockIcon,
   FolderKeyIcon,
   CodeIcon,
   DicesIcon,
-  FileCode2Icon,
   MegaphoneIcon,
   TagsIcon,
   WifiIcon,
   QuoteIcon,
   PercentIcon,
   CakeIcon,
-  CalendarDaysIcon,
   ScaleIcon,
   LandmarkIcon,
   RulerIcon,
-  PaintBucketIcon,
-  BoxIcon,
-  ReplaceIcon,
   WrapTextIcon,
-  RepeatIcon,
   BarChart3Icon,
   ReceiptIcon,
   BadgePercentIcon,
   NetworkIcon,
-  ScrollIcon,
   GlobeIcon,
   ArrowLeftRightIcon,
   CoinsIcon,
   RatioIcon,
-  CreditCardIcon,
   PaletteIcon,
-  AppWindowIcon,
   ImagesIcon,
   FilesIcon,
   FileStackIcon,
@@ -73,7 +58,6 @@ import {
   ImageDownIcon,
   RotateCwIcon,
   FileMinusIcon,
-  StampIcon,
   ListOrderedIcon,
   ShrinkIcon,
   FileArchiveIcon,
@@ -102,8 +86,6 @@ import {
   LaughIcon,
   ScanLineIcon,
   EraserIcon,
-  PenToolIcon,
-  Minimize2Icon,
   SpellCheckIcon,
   FilmIcon,
   VideoIcon,
@@ -111,7 +93,6 @@ import {
   AudioLinesIcon,
   ListMusicIcon,
   Volume2Icon,
-  CropIcon,
   CircleUserRoundIcon,
   ExpandIcon,
   MailIcon,
@@ -295,7 +276,7 @@ const baseDevTools: DevTool[] = [
       heading: "How does this word counter count words, sentences, and reading time?",
       body: "A word counter reports the length of a text in several units at once so you can check it against a limit before you publish. This one updates live as you type and shows six figures: words, characters including spaces, characters excluding spaces, sentences, paragraphs, and estimated reading time. Words are counted by splitting on whitespace, so a hyphenated term counts once and a stray dash counts as a word. Characters are counted as your text is stored, so line breaks are included and an emoji may count as two. A sentence is any run of text ending in a period, exclamation mark, or question mark followed by a space or the end; text with no closing punctuation shows zero sentences. Each line break starts a new paragraph. Reading time assumes 200 words per minute, rounds up to whole minutes, and shows at least one minute for any text. Nothing you type leaves your browser.",
     },
-    related: ["word-frequency", "case-converter", "text-diff"],
+    related: ["word-frequency", "case-converter"],
   },
   {
     slug: "case-converter",
@@ -557,27 +538,6 @@ const baseDevTools: DevTool[] = [
     related: ["case-converter", "url-encoder", "word-counter"],
   },
   {
-    slug: "text-diff",
-    name: "Text Diff Checker",
-    tagline: "Compare two texts and highlight the differences line by line.",
-    description:
-      "Free online text diff checker. Compare two blocks of text and see added and removed lines highlighted side by side.",
-    keywords: ["text diff", "diff checker", "compare text", "text comparison"],
-    icon: DiffIcon,
-    intro:
-      "Compare two blocks of text and instantly see what changed — added and removed lines are highlighted. Everything runs in your browser, so your text stays private.",
-    steps: [
-      "Paste the original text on the left.",
-      "Paste the changed text on the right.",
-      "Review the highlighted line-by-line differences.",
-    ],
-    faqs: [
-      { q: "Does it compare line by line or word by word?", a: "Line by line — each line is marked as unchanged, added, or removed." },
-      { q: "Is my text private?", a: "Yes — the comparison runs entirely in your browser and nothing is uploaded." },
-    ],
-    related: ["word-frequency", "word-counter", "case-converter"],
-  },
-  {
     slug: "qr-code",
     name: "QR Code Generator",
     tagline: "Create and download a QR code for any link or text.",
@@ -604,111 +564,6 @@ const baseDevTools: DevTool[] = [
     related: ["url-encoder", "color-converter", "hash-generator"],
   },
   {
-    slug: "html-entities",
-    name: "HTML Entity Encoder / Decoder",
-    tagline: "Encode and decode HTML entities safely.",
-    description:
-      "Free online HTML entity encoder and decoder. Convert special characters to HTML entities and back, instantly in your browser.",
-    keywords: ["html entity encoder", "html entity decoder", "html escape", "encode html"],
-    icon: CodeXmlIcon,
-    intro:
-      "Encode special characters like <, >, &, and quotes into safe HTML entities, or decode entities back to plain text. Everything runs in your browser.",
-    steps: [
-      "Choose Encode or Decode.",
-      "Paste your text or HTML.",
-      "Copy the result.",
-    ],
-    faqs: [
-      { q: "When should I encode HTML entities?", a: "Encode user-provided text before inserting it into HTML so it's shown as text and not interpreted as markup — a common XSS safeguard." },
-      { q: "Does decoding run any scripts?", a: "No — decoding is handled safely and never executes markup or scripts." },
-    ],
-    related: ["url-encoder", "base64", "json-formatter"],
-  },
-  {
-    slug: "json-to-csv",
-    name: "JSON to CSV Converter",
-    tagline: "Convert JSON arrays to CSV and back.",
-    description:
-      "Free online JSON to CSV converter. Convert a JSON array of objects to CSV, or CSV back to JSON — instantly in your browser.",
-    keywords: ["json to csv", "csv to json", "json csv converter", "convert json to csv"],
-    icon: FileSpreadsheetIcon,
-    intro:
-      "Convert a JSON array of objects into CSV, or turn CSV back into JSON. Handy for spreadsheets, data imports, and quick inspections — all in your browser.",
-    steps: [
-      "Choose JSON → CSV or CSV → JSON.",
-      "Paste your data.",
-      "Copy the converted output.",
-    ],
-    faqs: [
-      { q: "What JSON shape is supported?", a: 'An array of flat objects, e.g. [{"name":"A","age":1}]. Column headers come from the object keys.' },
-      { q: "How are commas and quotes handled?", a: "Values containing commas, quotes, or newlines are automatically quoted and escaped following RFC 4180." },
-    ],
-    related: ["json-formatter", "base64", "case-converter"],
-  },
-  {
-    slug: "image-to-base64",
-    name: "Image to Base64",
-    tagline: "Encode an image as a Base64 data URI.",
-    description:
-      "Free online image to Base64 converter. Encode PNG, JPG, SVG, and more as a Base64 data URI to embed in HTML or CSS.",
-    keywords: ["image to base64", "base64 image", "image data uri", "encode image base64"],
-    icon: ImageIcon,
-    intro:
-      "Turn an image into a Base64 data URI you can paste directly into HTML, CSS, or JSON — no hosting needed. Files are read entirely in your browser and never uploaded.",
-    steps: [
-      "Choose an image file.",
-      "Copy the data URI, or just the raw Base64.",
-      "Paste it into your img src, CSS background, or code.",
-    ],
-    faqs: [
-      { q: "Are my images uploaded?", a: "No — the file is read locally in your browser and converted on your device." },
-      { q: "When should I inline images as Base64?", a: "For small icons and assets it avoids an extra request; for large images a normal URL is usually better." },
-    ],
-    related: ["base64", "qr-code", "hash-generator"],
-  },
-  {
-    slug: "line-sorter",
-    name: "Line Sorter & Deduplicator",
-    tagline: "Sort, deduplicate, reverse, and trim lines of text.",
-    description:
-      "Free online line sorter and duplicate remover. Sort lines alphabetically, remove duplicates, reverse, and trim — instantly.",
-    keywords: ["sort lines", "remove duplicate lines", "line sorter", "deduplicate text"],
-    icon: ArrowDownUpIcon,
-    intro:
-      "Sort lines alphabetically, remove duplicate lines, reverse the order, and trim whitespace — a fast multi-tool for cleaning up lists of text.",
-    steps: [
-      "Paste your lines of text.",
-      "Toggle the operations you want (sort, dedupe, reverse, trim).",
-      "Copy the cleaned-up result.",
-    ],
-    faqs: [
-      { q: "Is sorting case-sensitive?", a: "You can choose — toggle case-insensitive sorting for natural A–Z ordering regardless of case." },
-      { q: "Which duplicate is kept?", a: "Deduplication keeps the first occurrence of each line and removes later repeats." },
-    ],
-    related: ["word-counter", "case-converter", "text-diff"],
-  },
-  {
-    slug: "cron-explainer",
-    name: "Cron Expression Explainer",
-    tagline: "Translate a cron expression into plain English.",
-    description:
-      "Free online cron expression explainer. Understand what a crontab schedule means in plain English, with the next run times.",
-    keywords: ["cron expression", "crontab", "cron explainer", "cron schedule"],
-    icon: CalendarClockIcon,
-    intro:
-      "Paste a cron expression and get a plain-English breakdown of when it runs, plus the next few scheduled times. Supports standard 5-field crontab syntax.",
-    steps: [
-      "Enter a 5-field cron expression (e.g. */5 * * * *).",
-      "Read the field-by-field schedule.",
-      "Check the upcoming run times.",
-    ],
-    faqs: [
-      { q: "Which cron format is supported?", a: "Standard 5-field crontab: minute, hour, day-of-month, month, day-of-week. Steps (*/5), ranges (1-5), and lists (1,3,5) are supported." },
-      { q: "What timezone are the next runs in?", a: "Next run times are computed in your browser's local timezone." },
-    ],
-    related: ["timestamp-converter", "regex-tester", "number-base-converter"],
-  },
-  {
     slug: "chmod-calculator",
     name: "Chmod Calculator",
     tagline: "Convert file permissions between octal and symbolic.",
@@ -727,7 +582,7 @@ const baseDevTools: DevTool[] = [
       { q: "What does chmod 755 mean?", a: "Owner can read/write/execute (7); group and others can read and execute (5). It's common for scripts and directories." },
       { q: "Numeric vs symbolic?", a: "Numeric uses digits 0–7 per role; symbolic uses letters like rwxr-xr-x. They represent the same permissions." },
     ],
-    related: ["number-base-converter", "hash-generator", "cron-explainer"],
+    related: ["number-base-converter", "hash-generator"],
   },
   {
     slug: "text-to-binary",
@@ -749,48 +604,6 @@ const baseDevTools: DevTool[] = [
       { q: "Can it decode binary back to text?", a: "Yes — paste space-separated 8-bit binary groups and switch to Binary → Text." },
     ],
     related: ["base64", "number-base-converter", "hash-generator"],
-  },
-  {
-    slug: "random-string",
-    name: "Random String Generator",
-    tagline: "Generate random strings, tokens, and test data.",
-    description:
-      "Free online random string generator. Create random strings and tokens with custom length and character sets, using secure randomness.",
-    keywords: ["random string generator", "random token", "generate random string", "random text"],
-    icon: DicesIcon,
-    intro:
-      "Generate random strings for tokens, test data, and identifiers, with control over length and character sets. Uses your browser's secure random generator.",
-    steps: [
-      "Set the length and character sets.",
-      "Choose how many to generate.",
-      "Copy the results.",
-    ],
-    faqs: [
-      { q: "Is the randomness secure?", a: "Yes — it uses the Web Crypto secure random generator, suitable for tokens and secrets." },
-      { q: "How is this different from the password generator?", a: "It's tuned for generating many identifiers or tokens at once with flexible alphabets, rather than one memorable password." },
-    ],
-    related: ["password-generator", "uuid-generator", "hash-generator"],
-  },
-  {
-    slug: "json-to-typescript",
-    name: "JSON to TypeScript",
-    tagline: "Generate TypeScript types from JSON.",
-    description:
-      "Free online JSON to TypeScript converter. Generate TypeScript interfaces and types from a JSON sample, instantly in your browser.",
-    keywords: ["json to typescript", "json to interface", "typescript types from json", "json to ts"],
-    icon: FileCode2Icon,
-    intro:
-      "Paste a JSON sample and get TypeScript types inferred from its structure — nested objects and arrays included. Great for quickly typing API responses.",
-    steps: [
-      "Paste a JSON object or array.",
-      "Copy the generated TypeScript.",
-      "Rename Root to fit your codebase.",
-    ],
-    faqs: [
-      { q: "How are arrays typed?", a: "Array element types are inferred from the first item; empty arrays become unknown[]." },
-      { q: "Are nested objects named?", a: "Nested objects are inlined as structural types for simplicity — extract them into named interfaces as you like." },
-    ],
-    related: ["json-formatter", "json-to-csv", "jwt-decoder"],
   },
   {
     slug: "utm-builder",
@@ -832,7 +645,7 @@ const baseDevTools: DevTool[] = [
       { q: "What are Open Graph tags?", a: "og: tags control how your page looks when shared on platforms like Facebook, LinkedIn, and Slack." },
       { q: "How long should title and description be?", a: "Aim for about 60 characters for the title and 155 for the description so they aren't truncated in search results." },
     ],
-    related: ["slugify", "url-encoder", "html-entities"],
+    related: ["slugify", "url-encoder"],
   },
   {
     slug: "wifi-qr",
@@ -874,7 +687,7 @@ const baseDevTools: DevTool[] = [
       { q: "What gets escaped?", a: "Double quotes, backslashes, tabs, and newlines are escaped using JSON string rules." },
       { q: "Is this the same as HTML escaping?", a: "No — this is for code and JSON strings. For HTML, use the HTML entity encoder." },
     ],
-    related: ["html-entities", "json-formatter", "base64"],
+    related: ["json-formatter", "base64"],
   },
   {
     slug: "unit-converter",
@@ -937,28 +750,7 @@ const baseDevTools: DevTool[] = [
       { q: "Can I calculate age at a past or future date?", a: "Yes — change the second date to any date and the age is calculated as of that date." },
       { q: "Is my date of birth stored anywhere?", a: "No — the calculation runs entirely in your browser and nothing is sent to a server." },
     ],
-    related: ["date-difference", "timestamp-converter", "percentage-calculator"],
-  },
-  {
-    slug: "date-difference",
-    name: "Date Difference Calculator",
-    tagline: "Count the days, weeks, and months between two dates.",
-    description:
-      "Free online date difference calculator. Find the duration between two dates in years, months, days, weeks, hours, and total days.",
-    keywords: ["date difference calculator", "days between dates", "duration calculator", "date duration"],
-    icon: CalendarDaysIcon,
-    intro:
-      "Find out exactly how much time is between two dates — in years, months, and days, plus totals in days, weeks, hours, and minutes. Great for deadlines, anniversaries, and project planning.",
-    steps: [
-      "Pick a start date.",
-      "Pick an end date (or use today).",
-      "Read the full breakdown of the duration.",
-    ],
-    faqs: [
-      { q: "Does the count include both the start and end date?", a: "It measures the span between the two dates, so the number of days is the difference between them." },
-      { q: "What if I enter the dates in the wrong order?", a: "No problem — the tool always shows a positive duration regardless of which date is earlier." },
-    ],
-    related: ["age-calculator", "timestamp-converter", "cron-explainer"],
+    related: ["timestamp-converter", "percentage-calculator"],
   },
   {
     slug: "bmi-calculator",
@@ -1003,69 +795,6 @@ const baseDevTools: DevTool[] = [
     related: ["percentage-calculator", "unit-converter", "bmi-calculator"],
   },
   {
-    slug: "css-gradient-generator",
-    name: "CSS Gradient Generator",
-    tagline: "Design linear and radial CSS gradients with live preview.",
-    description:
-      "Free online CSS gradient generator. Create linear and radial gradients with a live preview and copy the ready-to-use CSS.",
-    keywords: ["css gradient generator", "gradient generator", "linear gradient css", "background gradient"],
-    icon: PaintBucketIcon,
-    intro:
-      "Design beautiful linear and radial CSS gradients with a live preview. Pick your colors, set the angle, and copy the ready-to-use CSS background rule for your website.",
-    steps: [
-      "Choose a linear or radial gradient.",
-      "Pick your two colors and set the angle.",
-      "Copy the generated CSS.",
-    ],
-    faqs: [
-      { q: "How do I use the generated CSS?", a: "Paste the background rule onto any element, e.g. a div or a section, and the gradient appears as its background." },
-      { q: "Can I control the gradient direction?", a: "Yes — for linear gradients, use the angle slider to set the direction from 0 to 360 degrees." },
-    ],
-    related: ["color-converter", "box-shadow-generator", "meta-tag-generator"],
-  },
-  {
-    slug: "box-shadow-generator",
-    name: "CSS Box Shadow Generator",
-    tagline: "Visually build a CSS box-shadow and copy the code.",
-    description:
-      "Free online CSS box-shadow generator. Adjust offset, blur, spread, color, and inset with a live preview, then copy the box-shadow CSS.",
-    keywords: ["box shadow generator", "css box shadow", "box shadow css generator", "shadow generator"],
-    icon: BoxIcon,
-    intro:
-      "Build a CSS box-shadow visually with sliders for offset, blur, spread, color, and opacity — with a live preview. Toggle inset shadows and copy the exact CSS when it looks right.",
-    steps: [
-      "Adjust the offset, blur, spread, and color.",
-      "Toggle inset for an inner shadow if you want one.",
-      "Copy the generated box-shadow CSS.",
-    ],
-    faqs: [
-      { q: "What does spread do?", a: "Spread grows (positive) or shrinks (negative) the shadow's size before the blur is applied." },
-      { q: "What is an inset shadow?", a: "An inset shadow is drawn inside the element's edges instead of outside, creating an inner-shadow or pressed-in effect." },
-    ],
-    related: ["css-gradient-generator", "color-converter", "meta-tag-generator"],
-  },
-  {
-    slug: "find-replace",
-    name: "Find and Replace Text",
-    tagline: "Find and replace text online, with regex support.",
-    description:
-      "Free online find and replace tool. Search and replace text in bulk, with case-insensitive, whole-word, and regular-expression options.",
-    keywords: ["find and replace", "find and replace text", "text replace online", "regex replace"],
-    icon: ReplaceIcon,
-    intro:
-      "Find and replace text in any block of content — plain matches or full regular expressions, with case-insensitive and whole-word options. It shows how many matches were replaced, and everything runs in your browser.",
-    steps: [
-      "Paste your text.",
-      "Enter what to find and what to replace it with.",
-      "Toggle case, whole-word, or regex, then copy the result.",
-    ],
-    faqs: [
-      { q: "Does it support regular expressions?", a: "Yes — enable the Regex option to use JavaScript regular expressions, including capture groups like $1 in the replacement." },
-      { q: "Is my text uploaded?", a: "No — find and replace runs entirely in your browser and nothing is sent to a server." },
-    ],
-    related: ["case-converter", "text-diff", "remove-line-breaks"],
-  },
-  {
     slug: "remove-line-breaks",
     name: "Remove Line Breaks",
     tagline: "Strip line breaks and blank lines from text.",
@@ -1084,28 +813,7 @@ const baseDevTools: DevTool[] = [
       { q: "Can it also remove empty lines?", a: "Yes — turn on 'Remove blank lines' to drop empty lines while keeping the rest of your line structure." },
       { q: "Will it collapse multiple spaces?", a: "When replacing breaks with a space, consecutive spaces are collapsed so the text reads cleanly." },
     ],
-    related: ["find-replace", "case-converter", "word-counter"],
-  },
-  {
-    slug: "text-repeater",
-    name: "Text Repeater",
-    tagline: "Repeat any text or line multiple times.",
-    description:
-      "Free online text repeater. Repeat a word, sentence, or line any number of times, with a custom separator and optional numbering.",
-    keywords: ["text repeater", "repeat text", "repeat text online", "repeat word generator"],
-    icon: RepeatIcon,
-    intro:
-      "Repeat any text a set number of times, separated by new lines, spaces, or commas — with optional line numbering. Useful for test data, filler content, and quick lists.",
-    steps: [
-      "Enter the text to repeat.",
-      "Set how many times and pick a separator.",
-      "Copy the repeated output.",
-    ],
-    faqs: [
-      { q: "How many times can I repeat text?", a: "Up to 100,000 repetitions — though very large outputs may be slow to copy depending on your device." },
-      { q: "Can each copy be numbered?", a: "Yes — enable 'Number each line' to prefix every repetition with 1., 2., 3., and so on." },
-    ],
-    related: ["lorem-ipsum", "random-string", "word-counter"],
+    related: ["case-converter", "word-counter"],
   },
   {
     slug: "word-frequency",
@@ -1140,7 +848,7 @@ const baseDevTools: DevTool[] = [
       heading: "What is a word frequency counter, and what does keyword density mean?",
       body: "A word frequency counter lists every distinct word in a piece of text alongside how many times it appears, ranked from most to least common. Keyword density is each word's share of the total: a word used 6 times in 300 words has a density of 2%. This tool tokenizes on runs of letters, digits, and apostrophes, so it works across languages, keeps contractions like don't as one word, and splits hyphenated terms into their parts. You can ignore case, hide 76 common English stop words, and drop words below a minimum length. Density is always calculated against the full word count before filtering, so the percentages stay comparable when stop words are hidden. Results sort by count, then alphabetically, with a relative bar for each word. The screen shows the top 200 words; Copy CSV puts the complete list on your clipboard with word, count, and density columns. Everything runs in your browser.",
     },
-    related: ["word-counter", "case-converter", "text-diff"],
+    related: ["word-counter", "case-converter"],
   },
   {
     slug: "tip-calculator",
@@ -1206,27 +914,6 @@ const baseDevTools: DevTool[] = [
     related: ["number-base-converter", "chmod-calculator", "hash-generator"],
   },
   {
-    slug: "roman-numeral",
-    name: "Roman Numeral Converter",
-    tagline: "Convert numbers to Roman numerals and back.",
-    description:
-      "Free online Roman numeral converter. Convert numbers to Roman numerals and Roman numerals to numbers, from 1 to 3999.",
-    keywords: ["roman numeral converter", "number to roman numerals", "roman numerals to number", "roman numeral translator"],
-    icon: ScrollIcon,
-    intro:
-      "Convert numbers to Roman numerals and Roman numerals back to numbers, anywhere from 1 to 3999. It auto-detects which way you're converting and validates the numeral.",
-    steps: [
-      "Type a number (1–3999) or a Roman numeral.",
-      "The conversion appears instantly.",
-      "Copy the result.",
-    ],
-    faqs: [
-      { q: "What's the largest number supported?", a: "Standard Roman numerals go up to 3999 (MMMCMXCIX); larger values need overlines, which aren't part of the basic system." },
-      { q: "Does it validate Roman numerals?", a: "Yes — malformed numerals like 'IIII' or 'VX' are rejected, so only correctly formed numerals convert." },
-    ],
-    related: ["number-base-converter", "unit-converter", "text-to-binary"],
-  },
-  {
     slug: "timezone-converter",
     name: "Time Zone Converter",
     tagline: "Convert a time between any two time zones.",
@@ -1245,28 +932,7 @@ const baseDevTools: DevTool[] = [
       { q: "Does it handle daylight saving time?", a: "Yes — conversions use each zone's DST rules for the exact date you enter, so spring-forward and fall-back are accounted for." },
       { q: "Which time zones are supported?", a: "All IANA time zones your browser knows about — hundreds of cities and regions worldwide." },
     ],
-    related: ["timestamp-converter", "unit-converter", "date-difference"],
-  },
-  {
-    slug: "json-yaml",
-    name: "JSON to YAML Converter",
-    tagline: "Convert between JSON and YAML in both directions.",
-    description:
-      "Free online JSON to YAML converter. Convert JSON to YAML and YAML back to JSON instantly and privately in your browser.",
-    keywords: ["json to yaml", "yaml to json", "json yaml converter", "convert json to yaml"],
-    icon: ArrowLeftRightIcon,
-    intro:
-      "Convert JSON to YAML or YAML to JSON with a real parser, so nested structures, arrays, and types are preserved correctly. Everything runs in your browser — your data never leaves your device.",
-    steps: [
-      "Choose JSON → YAML or YAML → JSON.",
-      "Paste your data.",
-      "Copy the converted output.",
-    ],
-    faqs: [
-      { q: "Is the conversion accurate for nested data?", a: "Yes — it uses a proper YAML parser and serializer, so objects, arrays, and scalar types round-trip correctly." },
-      { q: "Why convert JSON to YAML?", a: "YAML is often easier to read and edit for configuration files (CI pipelines, Kubernetes, Docker Compose), while JSON is common for APIs and data exchange." },
-    ],
-    related: ["json-formatter", "json-to-csv", "json-to-typescript"],
+    related: ["timestamp-converter", "unit-converter"],
   },
   {
     slug: "gst-vat-calculator",
@@ -1311,69 +977,6 @@ const baseDevTools: DevTool[] = [
     related: ["unit-converter", "percentage-calculator", "color-converter"],
   },
   {
-    slug: "credit-card-validator",
-    name: "Credit Card Validator (Luhn)",
-    tagline: "Check a card number's Luhn checksum and detect its brand.",
-    description:
-      "Free online credit card validator. Check whether a card number passes the Luhn checksum and detect its brand — all in your browser.",
-    keywords: ["credit card validator", "luhn check", "card number validator", "luhn algorithm"],
-    icon: CreditCardIcon,
-    intro:
-      "Validate a credit card number's format using the Luhn checksum and detect its brand (Visa, Mastercard, Amex, and more). Useful for testing and form validation — it runs entirely in your browser.",
-    steps: [
-      "Paste or type a card number.",
-      "See whether it passes the Luhn check.",
-      "Check the detected card brand.",
-    ],
-    faqs: [
-      { q: "What is the Luhn algorithm?", a: "It's a simple checksum formula used to catch accidental errors in card numbers. Passing it means the number is well-formed — not that the card is real or active." },
-      { q: "Is it safe to enter a card number?", a: "Yes — validation happens entirely in your browser and nothing is sent anywhere. Still, only use test numbers, not sensitive live cards." },
-    ],
-    related: ["hash-generator", "regex-tester", "uuid-generator"],
-  },
-  {
-    slug: "color-shades-generator",
-    name: "Color Shades Generator",
-    tagline: "Generate tints and shades from any base color.",
-    description:
-      "Free online color shades generator. Create a palette of tints and shades from any HEX color — perfect for design systems and UI themes.",
-    keywords: ["color shades generator", "tints and shades", "color palette generator", "shade generator"],
-    icon: PaletteIcon,
-    intro:
-      "Turn any base color into a full range of tints (lighter) and shades (darker) — ideal for building a consistent color scale for a design system or UI theme. Click any swatch to copy its HEX value.",
-    steps: [
-      "Enter a base HEX color or use the picker.",
-      "See the generated tints and shades.",
-      "Click a swatch to copy its HEX.",
-    ],
-    faqs: [
-      { q: "What's the difference between a tint and a shade?", a: "A tint mixes the color with white to make it lighter; a shade mixes it with black to make it darker." },
-      { q: "Can I use these for a design system?", a: "Yes — the scale from light to dark is exactly what you need for a color ramp (like 50–900) in a UI theme." },
-    ],
-    related: ["color-converter", "css-gradient-generator", "box-shadow-generator"],
-  },
-  {
-    slug: "favicon-generator",
-    name: "Favicon Generator",
-    tagline: "Turn any image into favicons for your website.",
-    description:
-      "Free online favicon generator. Upload an image to create favicons in every size, download them as a ZIP, and copy the HTML tags — all in your browser.",
-    keywords: ["favicon generator", "create favicon", "favicon from image", "favicon maker"],
-    icon: AppWindowIcon,
-    intro:
-      "Upload any image and generate favicons in all the sizes modern browsers and devices need (16 to 512 px). Preview them, download individually or as a ZIP, and copy the HTML tags to drop into your site. Nothing is uploaded — it all happens in your browser.",
-    steps: [
-      "Upload a square image (512×512 or larger works best).",
-      "Download the sizes you need, or all of them as a ZIP.",
-      "Paste the provided tags into your page's <head>.",
-    ],
-    faqs: [
-      { q: "What size should a favicon be?", a: "Provide 16×16 and 32×32 for browser tabs and 180×180 for Apple touch icons; 192 and 512 are used for Android and PWAs. This tool generates all of them." },
-      { q: "Is my image uploaded?", a: "No — the image is processed entirely in your browser using a canvas, so it never leaves your device." },
-    ],
-    related: ["image-to-base64", "meta-tag-generator", "qr-code"],
-  },
-  {
     slug: "image-converter",
     name: "Image Converter (PNG, JPG, WebP)",
     tagline: "Convert images between PNG, JPG, and WebP.",
@@ -1392,36 +995,7 @@ const baseDevTools: DevTool[] = [
       { q: "Is my image uploaded to a server?", a: "No — conversion happens entirely in your browser using a canvas, so the file never leaves your device." },
       { q: "Which format should I use?", a: "JPG is best for photos, PNG for graphics with transparency, and WebP for the smallest size at good quality on the modern web." },
     ],
-    related: ["bulk-image-converter", "image-resizer", "favicon-generator"],
-  },
-  {
-    slug: "svg-to-png",
-    name: "SVG to PNG",
-    tagline: "Convert SVG files to PNG, JPG, or WebP.",
-    description:
-      "Free online SVG converter. Turn an SVG into a crisp PNG, JPG, or WebP at any scale — all in your browser, nothing uploaded.",
-    keywords: [
-      "svg to png",
-      "svg to jpg",
-      "svg to webp",
-      "svg converter",
-      "convert svg to image",
-      "svg to png converter",
-    ],
-    icon: FileImageIcon,
-    intro:
-      "Upload an SVG and export it as a PNG, JPG, or WebP at the exact size you need. Pick a scale (1×, 2×, 3×) to render sharp, high-resolution output — everything runs in your browser, so your file is never uploaded.",
-    steps: [
-      "Choose or drop an SVG file.",
-      "Pick the output format and a scale.",
-      "Download the rasterized image.",
-    ],
-    faqs: [
-      { q: "Is my SVG uploaded to a server?", a: "No — the SVG is rendered to a canvas and exported entirely in your browser, so the file never leaves your device." },
-      { q: "Can I export at a higher resolution?", a: "Yes — choose a 2×, 3×, or 4× scale to render the SVG larger for crisp, high-DPI output." },
-      { q: "What happens to transparency in JPG?", a: "JPG has no transparency, so transparent areas are filled with white. Choose PNG or WebP to keep transparency." },
-    ],
-    related: ["svg-to-image", "image-converter", "image-resizer"],
+    related: ["bulk-image-converter", "image-resizer"],
   },
   {
     slug: "svg-to-image",
@@ -1450,7 +1024,7 @@ const baseDevTools: DevTool[] = [
       { q: "Why isn't my SVG rendering?", a: "Make sure it's a complete, valid <svg>…</svg> element with a width/height or viewBox. Images or fonts referenced by external URL may not render, for security reasons." },
       { q: "Can I control the output size?", a: "Yes — pick a scale multiplier to render larger, sharper output than the SVG's intrinsic size." },
     ],
-    related: ["svg-to-png", "image-converter", "add-text-to-image"],
+    related: ["image-converter", "add-text-to-image"],
   },
   {
     slug: "image-resizer",
@@ -1471,7 +1045,7 @@ const baseDevTools: DevTool[] = [
       { q: "Will resizing distort my image?", a: "Not if you keep &quot;Lock ratio&quot; enabled — the other dimension is calculated automatically to preserve the proportions." },
       { q: "Are my images private?", a: "Yes — resizing is done locally in your browser, so images never leave your device." },
     ],
-    related: ["bulk-image-converter", "image-converter", "favicon-generator"],
+    related: ["bulk-image-converter", "image-converter"],
   },
   {
     slug: "password-strength-checker",
@@ -1492,7 +1066,7 @@ const baseDevTools: DevTool[] = [
       { q: "Is it safe to type my password here?", a: "Yes — the analysis runs entirely in your browser and nothing is transmitted or stored. Still, avoid testing a password you're actively using anywhere sensitive." },
       { q: "What is entropy?", a: "Entropy measures unpredictability in bits — higher is stronger. It grows with password length and the variety of characters used." },
     ],
-    related: ["password-generator", "hash-generator", "random-string"],
+    related: ["password-generator", "hash-generator"],
   },
   {
     slug: "random-number-generator",
@@ -1513,7 +1087,7 @@ const baseDevTools: DevTool[] = [
       { q: "Can I generate numbers with no repeats?", a: "Yes — enable &quot;No duplicates&quot; and every number in the result set will be unique (as long as the range is large enough)." },
       { q: "Is the range inclusive?", a: "Yes — both the minimum and maximum values can be generated." },
     ],
-    related: ["random-string", "uuid-generator", "password-generator"],
+    related: ["uuid-generator", "password-generator"],
   },
   {
     slug: "strip-html",
@@ -1534,7 +1108,7 @@ const baseDevTools: DevTool[] = [
       { q: "Does it run any scripts in the HTML?", a: "No — the HTML is parsed safely to extract text only; no scripts or markup are ever executed." },
       { q: "What happens to entities like &amp;amp;?", a: "They're decoded to their real characters (for example &amp;amp; becomes &amp;) in the plain-text output." },
     ],
-    related: ["html-entities", "find-replace", "word-counter"],
+    related: ["word-counter"],
   },
   {
     slug: "bmr-calculator",
@@ -1604,7 +1178,7 @@ const baseDevTools: DevTool[] = [
       heading: "What does a bulk image converter do, and how does this one work?",
       body: "A bulk image converter changes the format of many images in one pass instead of opening each file separately. This tool accepts any image your browser can display, converts every file to JPG, PNG, or WebP, or keeps each file's original format, and can shrink images to a maximum size in pixels. That maximum applies to the longer side, keeps the aspect ratio, and only ever downscales, so small images are left alone. A quality slider from 10 to 100 controls JPG and WebP output and is hidden for PNG, which is lossless. Because JPG has no transparency, transparent areas are filled with white when you convert to it. Each image is redrawn on a canvas and re-encoded in your browser, so processing happens on your device rather than a server, and there is no file-size limit. Free use converts three images per batch with individual downloads; Pro removes the limit and adds a single ZIP download. Before and after sizes are shown per file.",
     },
-    related: ["image-converter", "image-resizer", "favicon-generator"],
+    related: ["image-converter", "image-resizer"],
     pro: true,
   },
   {
@@ -1722,24 +1296,7 @@ const baseDevTools: DevTool[] = [
       { q: "Can I start numbering from a specific number?", a: "Yes — set any starting number (for example, start at 1 while skipping a cover page by choosing 0)." },
       { q: "Where are the numbers placed?", a: "At the bottom of each page — centered, left, or right, depending on your choice." },
     ],
-    related: ["watermark-pdf", "merge-pdf", "split-pdf"],
-  },
-  {
-    slug: "watermark-pdf",
-    name: "Watermark PDF",
-    tagline: "Add a text watermark across every page.",
-    description:
-      "Free online PDF watermark tool. Add a diagonal text watermark to every page of a PDF with adjustable opacity — privately in your browser.",
-    keywords: ["watermark pdf", "add watermark to pdf", "pdf watermark", "stamp pdf"],
-    icon: StampIcon,
-    intro:
-      "Stamp a text watermark — like DRAFT or CONFIDENTIAL — diagonally across every page of a PDF, with adjustable opacity. It runs entirely in your browser, so your document is never uploaded.",
-    steps: ["Choose a PDF.", "Enter the watermark text and opacity.", "Add the watermark and download."],
-    faqs: [
-      { q: "Can I control how visible the watermark is?", a: "Yes — the opacity slider lets you make it a faint background mark or a bold overlay." },
-      { q: "Does it watermark all pages?", a: "Yes — the watermark is applied to every page of the document." },
-    ],
-    related: ["pdf-page-numbers", "merge-pdf", "images-to-pdf"],
+    related: ["merge-pdf", "split-pdf"],
   },
   {
     slug: "pdf-to-images",
@@ -1856,7 +1413,7 @@ const baseDevTools: DevTool[] = [
       { q: "Which SQL dialects are supported?", a: "Standard SQL, MySQL, MariaDB, PostgreSQL, SQLite, BigQuery, SQL Server (T-SQL), and Oracle (PL/SQL)." },
       { q: "Is my SQL sent anywhere?", a: "No — formatting happens entirely in your browser, so your queries are never uploaded." },
     ],
-    related: ["json-formatter", "json-to-typescript", "regex-tester"],
+    related: ["json-formatter", "regex-tester"],
   },
   {
     slug: "xml-formatter",
@@ -1873,7 +1430,7 @@ const baseDevTools: DevTool[] = [
       { q: "Does it validate my XML?", a: "Yes — if the XML is malformed, the tool shows the parser error instead of formatting it." },
       { q: "Is my XML uploaded?", a: "No — parsing and formatting happen entirely in your browser." },
     ],
-    related: ["json-formatter", "code-beautifier", "json-to-csv"],
+    related: ["json-formatter", "code-beautifier"],
   },
   {
     slug: "code-beautifier",
@@ -1911,7 +1468,7 @@ const baseDevTools: DevTool[] = [
       { q: "Is my document uploaded to sign it?", a: "No — the PDF is opened and signed entirely in your browser, so it never leaves your device. That makes it safe for sensitive contracts." },
       { q: "Can I use an existing signature image?", a: "Yes — switch to &quot;Upload image&quot; and use a PNG of your signature (a transparent background looks best)." },
     ],
-    related: ["merge-pdf", "watermark-pdf", "pdf-page-numbers"],
+    related: ["merge-pdf", "pdf-page-numbers"],
   },
   {
     slug: "markdown-to-html",
@@ -1928,24 +1485,7 @@ const baseDevTools: DevTool[] = [
       { q: "What Markdown features are supported?", a: "Standard Markdown — headings, bold/italic, links, lists, code blocks, blockquotes, tables, and more." },
       { q: "Is my content uploaded?", a: "No — conversion happens entirely in your browser." },
     ],
-    related: ["html-to-markdown", "code-beautifier", "html-entities"],
-  },
-  {
-    slug: "html-to-markdown",
-    name: "HTML to Markdown",
-    tagline: "Convert HTML into clean Markdown.",
-    description:
-      "Free online HTML to Markdown converter. Turn HTML into clean, readable Markdown — instantly and privately in your browser.",
-    keywords: ["html to markdown", "html to md", "convert html to markdown", "markdown from html"],
-    icon: FileTextIcon,
-    intro:
-      "Convert HTML into clean Markdown — perfect for moving web content into docs, READMEs, or a CMS. Headings, links, lists, and code blocks are preserved. It all runs in your browser.",
-    steps: ["Paste your HTML.", "Get the Markdown instantly.", "Copy the result."],
-    faqs: [
-      { q: "Does it keep links and formatting?", a: "Yes — headings, bold/italic, links, lists, and fenced code blocks are converted to their Markdown equivalents." },
-      { q: "Is my HTML sent anywhere?", a: "No — the conversion runs locally in your browser." },
-    ],
-    related: ["markdown-to-html", "strip-html", "html-entities"],
+    related: ["code-beautifier"],
   },
   {
     slug: "text-to-pdf",
@@ -2593,29 +2133,6 @@ const baseDevTools: DevTool[] = [
     serverSide: true,
   },
   {
-    slug: "screen-recorder",
-    name: "Screen Recorder",
-    tagline: "Record your screen in the browser — no watermark, no time limit, nothing uploaded.",
-    description:
-      "Free online screen recorder. Record your screen, a window, or a tab with audio and your mic — right in your browser. No sign-up, no watermark, no time limit, and nothing is uploaded.",
-    keywords: ["screen recorder", "free screen recorder", "online screen recorder", "record screen online", "screen recorder no watermark"],
-    icon: MonitorIcon,
-    intro:
-      "Record your screen, a window, or a browser tab — with system audio and your microphone if you want — entirely in your browser. No sign-up, no watermark, and no time limit. The recording is created on your device and never uploaded, then you download it as a video file.",
-    steps: [
-      "Choose whether to include your microphone, then click Start recording.",
-      "Pick a screen, window, or tab to share (tick 'Share audio' to capture system sound).",
-      "Pause or stop when done — preview and download your recording (.webm).",
-    ],
-    faqs: [
-      { q: "Is it really free and without a watermark?", a: "Yes — no sign-up, no watermark, and no time limit. Unlike many recorders, it records locally in your browser, so there's nothing to pay for and nothing uploaded." },
-      { q: "Does it record audio and my microphone?", a: "Yes. Tick 'Share audio' in the browser prompt to capture system/tab sound, and turn on the microphone toggle to add narration. Both are mixed into the recording." },
-      { q: "Why is the file a .webm?", a: "Browsers record to WebM. It plays in most players and browsers — and if you need MP4, you can convert it for free with our Video to MP4 tool." },
-      { q: "Does it work on my phone?", a: "Screen recording uses a browser feature that's only available on desktop browsers (Chrome, Edge, Firefox). On a phone, use your device's built-in screen recorder." },
-    ],
-    related: ["video-to-mp4", "compress-video", "trim-video"],
-  },
-  {
     slug: "video-to-gif",
     name: "Video to GIF",
     tagline: "Turn a video clip into an animated GIF.",
@@ -2793,23 +2310,6 @@ const baseDevTools: DevTool[] = [
     related: ["change-volume", "audio-converter", "trim-audio"],
   },
   {
-    slug: "crop-image",
-    name: "Crop Image",
-    tagline: "Crop an image to any size or aspect ratio.",
-    description:
-      "Free online image cropper. Drag to crop any JPG, PNG, or WebP to the exact size or aspect ratio you need — right in your browser, no upload.",
-    keywords: ["crop image", "image cropper", "crop photo online", "crop picture", "crop jpg"],
-    icon: CropIcon,
-    intro:
-      "Crop an image down to just the part you want — drag the box, resize the corners, or pick an aspect ratio like 1:1 or 16:9. It runs entirely in your browser, so your image never leaves your device.",
-    steps: ["Choose an image.", "Drag the crop box and resize the corners (or pick an aspect ratio).", "Crop and download."],
-    faqs: [
-      { q: "Is my image uploaded?", a: "No — cropping happens entirely in your browser; your image never leaves your device." },
-      { q: "Does cropping reduce quality?", a: "No — it keeps the original pixels inside your selection at full quality (JPEGs are re-saved at high quality)." },
-    ],
-    related: ["rotate-image", "circle-crop", "image-resizer"],
-  },
-  {
     slug: "rotate-image",
     name: "Rotate & Flip Image",
     tagline: "Rotate or flip an image in your browser.",
@@ -2824,7 +2324,7 @@ const baseDevTools: DevTool[] = [
       { q: "Is my image uploaded?", a: "No — everything happens in your browser; your image never leaves your device." },
       { q: "Will rotating lose quality?", a: "No — 90° rotations and flips are lossless. JPEGs are re-saved at high quality." },
     ],
-    related: ["crop-image", "circle-crop", "image-converter"],
+    related: ["circle-crop", "image-converter"],
   },
   {
     slug: "circle-crop",
@@ -2841,7 +2341,7 @@ const baseDevTools: DevTool[] = [
       { q: "Does the result have a transparent background?", a: "Yes — the corners outside the circle are transparent, so it drops cleanly onto any background." },
       { q: "Is my image uploaded?", a: "No — cropping happens in your browser; your image never leaves your device." },
     ],
-    related: ["crop-image", "rotate-image", "favicon-generator"],
+    related: ["rotate-image"],
   },
   {
     slug: "add-text-to-image",
@@ -2858,24 +2358,7 @@ const baseDevTools: DevTool[] = [
       { q: "Can I control where the text goes?", a: "Yes — place it at the top, center, or bottom, and adjust the size and color to fit." },
       { q: "Is my image uploaded?", a: "No — the text is drawn in your browser; your image never leaves your device." },
     ],
-    related: ["crop-image", "rotate-image", "watermark-pdf"],
-  },
-  {
-    slug: "image-to-ico",
-    name: "Image to ICO",
-    tagline: "Convert an image to a Windows .ico icon.",
-    description:
-      "Free online image to ICO converter. Turn a PNG or JPG into a multi-size Windows .ico icon (favicon) right in your browser — no upload, no watermark.",
-    keywords: ["image to ico", "png to ico", "ico converter", "favicon ico", "convert image to icon"],
-    icon: AppWindowIcon,
-    intro:
-      "Convert an image into a Windows .ico icon containing multiple sizes — perfect for a favicon or app icon. It runs entirely in your browser, so your image never leaves your device.",
-    steps: ["Choose an image (a square PNG works best).", "Pick which sizes to include.", "Create and download the .ico."],
-    faqs: [
-      { q: "What sizes are included?", a: "Standard makes a 16, 32, and 48 px icon; All sizes adds 64, 128, and 256 px for high-DPI displays." },
-      { q: "Is my image uploaded?", a: "No — the ICO is built in your browser; your image never leaves your device." },
-    ],
-    related: ["favicon-generator", "crop-image", "image-converter"],
+    related: ["rotate-image"],
   },
   {
     slug: "csv-to-xlsx",
@@ -2899,7 +2382,7 @@ const baseDevTools: DevTool[] = [
       heading: "How does CSV to Excel conversion work, and what changes in the file?",
       body: "A CSV file is plain text with one row per line and commas between values; an XLSX file is a zipped bundle of XML that Excel, Google Sheets, and LibreOffice open natively with real columns and cell types. This converter reads a comma-separated file in your browser, parses it following the CSV standard so quoted fields, doubled quotes, and line breaks inside quotes are handled correctly, and writes a single-sheet workbook without uploading anything. Plain integers and decimals become numeric cells you can sum and sort; everything else stays text, which means ZIP codes and IDs keep their leading zeros and dates are left as written rather than reinterpreted. Only comma delimiters are supported, so semicolon or tab-separated files will land in one column. The first row is written like any other, with no bold header or filter applied. There is no size limit, the output keeps your file's name with an .xlsx extension, and you see the row and column count before downloading.",
     },
-    related: ["xlsx-to-csv", "excel-to-pdf", "json-to-csv"],
+    related: ["xlsx-to-csv", "excel-to-pdf"],
   },
   {
     slug: "xlsx-to-csv",
@@ -2916,7 +2399,7 @@ const baseDevTools: DevTool[] = [
       { q: "Which sheet gets exported?", a: "The first worksheet is exported to CSV, since CSV files hold a single table of data." },
       { q: "Is my file kept?", a: "No — it's processed on our server only to perform the conversion, then deleted." },
     ],
-    related: ["csv-to-xlsx", "excel-to-pdf", "json-to-csv"],
+    related: ["csv-to-xlsx", "excel-to-pdf"],
     pro: true,
     serverSide: true,
   },
@@ -3060,7 +2543,7 @@ const baseDevTools: DevTool[] = [
       { q: "How do the AI captions work?", a: "Describe your topic or situation and AI suggests classic top/bottom caption pairs — tap one to use it, then tweak. AI captions need a free account; the manual editor is free with no sign-up." },
       { q: "Is there a watermark?", a: "No — your downloaded meme is clean, with no watermark or branding." },
     ],
-    related: ["add-text-to-image", "crop-image", "image-converter"],
+    related: ["add-text-to-image", "image-converter"],
   },
   {
     slug: "time-calculator",
@@ -3083,41 +2566,7 @@ const baseDevTools: DevTool[] = [
       heading: "How does a time calculator add, subtract, and find durations?",
       body: "A time calculator does arithmetic on clock times and durations, which ordinary calculators get wrong because minutes and seconds roll over at 60 rather than 100. This one has two modes. Add or Subtract takes two spans entered as hours, minutes, and seconds, converts each to total seconds, applies the operation, and splits the answer back into hours, minutes, and seconds, so entering 90 minutes is fine and comes back as 1h 30m. Hours are not capped, so totals beyond 24 hours display as is, and if you subtract a larger span from a smaller one the result is shown with a minus sign. Duration takes a start and end clock time in hours and minutes and gives the gap between them; if the end is earlier than the start, it assumes you crossed midnight and adds a day. Results update as you type, values are whole numbers, and no dates or time zones are involved. Everything runs in your browser.",
     },
-    related: ["date-difference", "age-calculator", "timestamp-converter"],
-  },
-  {
-    slug: "color-picker-from-image",
-    name: "Color Picker from Image",
-    tagline: "Pick colors from an image — get HEX, RGB, and HSL.",
-    description:
-      "Free online image color picker. Upload an image and click any pixel to grab its HEX, RGB, and HSL values — privately in your browser.",
-    keywords: ["color picker from image", "image color picker", "get color from image", "hex from image", "pick color from photo", "eyedropper online"],
-    icon: PipetteIcon,
-    intro:
-      "Upload an image and click anywhere to sample that pixel's exact color — with HEX, RGB, and HSL ready to copy. Great for matching brand colors from a screenshot. It all runs in your browser; your image is never uploaded.",
-    steps: ["Upload an image.", "Click any spot to pick its color.", "Copy the HEX, RGB, or HSL value."],
-    faqs: [
-      { q: "Is my image uploaded?", a: "No — the image is read into a canvas locally in your browser, so it never leaves your device." },
-      { q: "What values do I get?", a: "Each picked color is shown as HEX, RGB, and HSL, and you can copy any of them with one click." },
-    ],
-    related: ["color-converter", "color-shades-generator", "css-gradient-generator"],
-  },
-  {
-    slug: "svg-optimizer",
-    name: "SVG Optimizer",
-    tagline: "Minify and clean up SVG code to shrink the file.",
-    description:
-      "Free online SVG optimizer and minifier. Strip editor metadata, comments, and extra whitespace to make SVGs smaller — in your browser, nothing uploaded.",
-    keywords: ["svg optimizer", "minify svg", "optimize svg online", "svg minifier", "svgo online", "compress svg"],
-    icon: Minimize2Icon,
-    intro:
-      "Paste an SVG and get a smaller, cleaner version — comments, editor metadata (Inkscape/Illustrator), and redundant whitespace are stripped and long decimals rounded, without changing how it looks. Everything runs in your browser.",
-    steps: ["Paste your SVG code.", "See the optimized output and how much smaller it is.", "Copy or download the result."],
-    faqs: [
-      { q: "Will optimizing change how my SVG looks?", a: "No — it only removes invisible bloat (comments, editor metadata, extra whitespace) and rounds long decimals, so the rendering stays the same." },
-      { q: "Is my SVG uploaded?", a: "No — optimization runs entirely in your browser; the code never leaves your device." },
-    ],
-    related: ["svg-to-png", "svg-to-image", "code-beautifier"],
+    related: ["age-calculator", "timestamp-converter"],
   },
   {
     slug: "html-minifier",
@@ -3134,41 +2583,7 @@ const baseDevTools: DevTool[] = [
       { q: "Does it break my scripts or preformatted text?", a: "No — the contents of <pre>, <textarea>, <script>, and <style> are preserved exactly; only the surrounding markup is minified." },
       { q: "Is my HTML uploaded?", a: "No — minification happens entirely in your browser." },
     ],
-    related: ["code-beautifier", "strip-html", "html-entities"],
-  },
-  {
-    slug: "css-minifier",
-    name: "CSS Minifier",
-    tagline: "Minify CSS to shrink stylesheet size.",
-    description:
-      "Free online CSS minifier. Compress and optimize your CSS — remove comments and whitespace and compact rules — in your browser with the csso engine.",
-    keywords: ["css minifier", "minify css", "css compressor", "compress css", "css minify online", "optimize css"],
-    icon: FileCode2Icon,
-    intro:
-      "Paste CSS and get a minified, optimized stylesheet using the csso engine — comments and whitespace removed and rules compacted. See how many bytes you save. It all runs in your browser.",
-    steps: ["Paste your CSS.", "See the minified output and size saved.", "Copy or download the result."],
-    faqs: [
-      { q: "Is my CSS uploaded?", a: "No — minification runs entirely in your browser with the csso library; your code never leaves your device." },
-      { q: "Is the output safe to use?", a: "Yes — csso is a well-established optimizer that preserves your styles while compacting the output." },
-    ],
-    related: ["css-gradient-generator", "code-beautifier", "html-minifier"],
-  },
-  {
-    slug: "js-minifier",
-    name: "JavaScript Minifier",
-    tagline: "Minify JavaScript with Terser.",
-    description:
-      "Free online JavaScript minifier. Compress and mangle your JS with the Terser engine to shrink file size — in your browser, nothing uploaded.",
-    keywords: ["javascript minifier", "js minifier", "minify javascript", "minify js", "js compressor", "terser online"],
-    icon: BracesIcon,
-    intro:
-      "Paste JavaScript and get a minified version using Terser — whitespace and comments removed and names shortened where safe. See the size you save. Everything runs in your browser.",
-    steps: ["Paste your JavaScript.", "See the minified output and size saved.", "Copy or download the result."],
-    faqs: [
-      { q: "Is my code uploaded?", a: "No — minification runs entirely in your browser with the Terser library; your code never leaves your device." },
-      { q: "What if my JS has a syntax error?", a: "Terser reports it — fix the syntax and the minified output appears automatically." },
-    ],
-    related: ["json-formatter", "code-beautifier", "css-minifier"],
+    related: ["code-beautifier", "strip-html"],
   },
   {
     slug: "json-xml",
@@ -3185,7 +2600,7 @@ const baseDevTools: DevTool[] = [
       { q: "Is my data uploaded?", a: "No — conversion runs entirely in your browser; your data never leaves your device." },
       { q: "Are XML attributes handled?", a: "Yes — attributes are preserved using an @_ prefix when converting between XML and JSON." },
     ],
-    related: ["json-yaml", "json-to-csv", "xml-formatter"],
+    related: ["xml-formatter"],
   },
   {
     slug: "qr-scanner",
@@ -3205,57 +2620,6 @@ const baseDevTools: DevTool[] = [
     related: ["qr-code", "wifi-qr", "bulk-qr-generator"],
   },
   {
-    slug: "markdown-to-pdf",
-    name: "Markdown to PDF",
-    tagline: "Convert Markdown to a clean PDF document.",
-    description:
-      "Free online Markdown to PDF converter. Paste Markdown, preview it, and download a clean PDF with selectable text — in your browser, nothing uploaded.",
-    keywords: ["markdown to pdf", "md to pdf", "convert markdown to pdf", "markdown pdf", "export markdown as pdf"],
-    icon: FileTextIcon,
-    intro:
-      "Turn Markdown into a clean, shareable PDF — headings, lists, quotes, and code blocks are laid out with real, selectable text. Preview as you type, then download. It all runs in your browser.",
-    steps: ["Paste or write your Markdown.", "Check the live preview.", "Download the PDF."],
-    faqs: [
-      { q: "Is my content uploaded?", a: "No — both the preview and the PDF are generated entirely in your browser." },
-      { q: "Is the PDF text selectable?", a: "Yes — the text is rendered as real, selectable text, not a flat image." },
-    ],
-    related: ["markdown-to-html", "html-to-pdf", "text-to-pdf"],
-  },
-  {
-    slug: "image-to-svg",
-    name: "Image to SVG",
-    tagline: "Vectorize a PNG or JPG into a scalable SVG.",
-    description:
-      "Free online image to SVG converter (vectorizer). Trace a PNG or JPG into a scalable SVG — in your browser, nothing uploaded.",
-    keywords: ["image to svg", "png to svg", "jpg to svg", "vectorize image", "image vectorizer", "convert image to svg", "raster to vector"],
-    icon: PenToolIcon,
-    intro:
-      "Turn a raster image (PNG or JPG) into a scalable SVG by tracing its shapes and colors. Pick a detail level, preview the result, then copy or download the SVG. It all runs in your browser.",
-    steps: ["Upload a PNG or JPG.", "Choose a detail level.", "Copy or download the traced SVG."],
-    faqs: [
-      { q: "Is my image uploaded?", a: "No — tracing runs entirely in your browser; your image never leaves your device." },
-      { q: "What works best?", a: "Logos, icons, and flat graphics vectorize cleanly. Detailed photos produce large SVGs and may look posterized — lower the detail for a smaller file." },
-    ],
-    related: ["svg-to-png", "svg-optimizer", "image-converter"],
-  },
-  {
-    slug: "currency-converter",
-    name: "Currency Converter",
-    tagline: "Convert between world currencies at live rates.",
-    description:
-      "Free online currency converter with live exchange rates for 160+ currencies. Convert any amount between currencies instantly.",
-    keywords: ["currency converter", "exchange rate calculator", "convert currency", "money converter", "usd to eur", "live exchange rates"],
-    icon: CoinsIcon,
-    intro:
-      "Convert any amount between 160+ world currencies using up-to-date exchange rates. Pick your currencies, enter an amount, and see the conversion and the current rate instantly.",
-    steps: ["Enter an amount.", "Pick the currencies to convert from and to.", "See the converted amount and live rate."],
-    faqs: [
-      { q: "How current are the rates?", a: "Rates come from a live source and refresh hourly. The last update time is shown below the result." },
-      { q: "Which currencies are supported?", a: "Over 160 world currencies, including USD, EUR, GBP, JPY, PKR, INR, and more." },
-    ],
-    related: ["unit-converter", "percentage-calculator", "discount-calculator"],
-  },
-  {
     slug: "remove-background",
     name: "Remove Image Background",
     tagline: "Automatically remove the background from an image.",
@@ -3271,7 +2635,7 @@ const baseDevTools: DevTool[] = [
       { q: "Why does the first run take longer?", a: "The first use downloads a one-time AI model (a few MB). After that it's cached and runs much faster." },
       { q: "What do I get?", a: "A PNG with a transparent background, ready to drop onto any color or design." },
     ],
-    related: ["crop-image", "circle-crop", "image-converter"],
+    related: ["circle-crop", "image-converter"],
   },
   {
     slug: "protect-pdf",
@@ -3401,13 +2765,13 @@ const baseDevTools: DevTool[] = [
     keywords: ["cron generator", "cron expression generator", "english to cron", "crontab generator", "cron from text"],
     icon: CalendarClockIcon,
     intro:
-      "Describe when you want something to run — 'every 15 minutes', 'the first of every month at midnight', 'weekdays at 9am' — and get the matching 5-field cron expression, with a plain-English confirmation so you can double-check it. Verify it with the Cron Explainer.",
-    steps: ["Describe the schedule in plain English.", "Generate the cron expression.", "Copy it, or confirm it in the Cron Explainer."],
+      "Describe when you want something to run — 'every 15 minutes', 'the first of every month at midnight', 'weekdays at 9am' — and get the matching 5-field cron expression, with a plain-English confirmation so you can double-check it.",
+    steps: ["Describe the schedule in plain English.", "Generate the cron expression.", "Check the plain-English confirmation, then copy it."],
     faqs: [
       { q: "What cron format is used?", a: "Standard 5-field cron (minute, hour, day-of-month, month, day-of-week) used by crontab, most schedulers, and CI systems." },
-      { q: "How do I check it's right?", a: "The tool includes a plain-English confirmation of when it runs, and you can paste the result into the Cron Explainer for a full breakdown." },
+      { q: "How do I check it's right?", a: "The tool includes a plain-English confirmation of when it runs." },
     ],
-    related: ["cron-explainer", "code-explainer", "regex-generator"],
+    related: ["code-explainer", "regex-generator"],
     pro: true,
     serverSide: true,
   },
@@ -3538,7 +2902,7 @@ const baseDevTools: DevTool[] = [
       { q: "Does it simplify the result?", a: "Yes — the answer is automatically reduced to lowest terms using the greatest common divisor, and shown as a decimal and mixed number too." },
       { q: "Can it handle negative fractions?", a: "Yes — enter a negative numerator (e.g. -3) and the sign is handled correctly." },
     ],
-    related: ["percentage-calculator", "unit-converter", "roman-numeral"],
+    related: ["percentage-calculator", "unit-converter"],
   },
   {
     slug: "ideal-weight-calculator",
@@ -3572,44 +2936,10 @@ const baseDevTools: DevTool[] = [
       { q: "What contrast ratio do I need?", a: "WCAG AA requires 4.5:1 for normal text and 3:1 for large text; AAA requires 7:1 and 4.5:1. Aim for AA at minimum." },
       { q: "What counts as large text?", a: "Roughly 18pt and up, or 14pt and up if bold. Large text is allowed a lower contrast ratio." },
     ],
-    related: ["color-converter", "css-gradient-generator", "color-shades-generator"],
+    related: ["color-converter"],
   },
 
   // --- Text-style & image generators (client-side) ---
-  {
-    slug: "fancy-text-generator",
-    name: "Fancy Text Generator",
-    tagline: "Turn text into 𝓯𝓪𝓷𝓬𝔂 fonts, bold, italic & more.",
-    description:
-      "Free fancy text generator. Turn plain text into 𝐛𝐨𝐥𝐝, 𝑖𝑡𝑎𝑙𝑖𝑐, 𝓼𝓬𝓻𝓲𝓹𝓽, strikethrough and dozens of cool Unicode font styles you can copy-paste into Instagram, TikTok, and bios. Free, instant, in your browser.",
-    keywords: ["fancy text generator", "font generator", "cool text generator", "instagram fonts", "stylish text", "bold text generator"],
-    icon: TypeOutlineIcon,
-    intro:
-      "Turn plain text into dozens of stylish Unicode fonts — 𝐛𝐨𝐥𝐝, 𝑖𝑡𝑎𝑙𝑖𝑐, 𝓈𝒸𝓇𝒾𝓅𝓉, 𝔤𝔬𝔱𝔥𝔦𝔠, 𝕕𝕠𝕦𝕓𝕝𝕖-𝕤𝕥𝕣𝕦𝕔𝕜, strikethrough, underline, and upside-down. They're real Unicode characters, so you can paste them straight into Instagram, TikTok, X, Discord, and most bios. Type once and copy any style.",
-    steps: ["Type or paste your text.", "Browse the generated font styles.", "Tap Copy on the one you like and paste it anywhere."],
-    faqs: [
-      { q: "Will these fonts work on Instagram and TikTok?", a: "Yes — they're standard Unicode characters, not images, so they paste into bios, captions, and posts on most apps. A few apps may not render every style." },
-      { q: "Is it really free?", a: "Completely free with no sign-up. Everything runs in your browser." },
-    ],
-    related: ["case-converter", "ascii-art-generator", "word-counter"],
-  },
-  {
-    slug: "ascii-art-generator",
-    name: "ASCII Art Generator",
-    tagline: "Turn any image into ASCII art.",
-    description:
-      "Free ASCII art generator. Turn a photo or image into text-based ASCII art, adjust the detail, and copy or download it. Runs entirely in your browser — no upload.",
-    keywords: ["ascii art generator", "image to ascii", "photo to ascii art", "ascii art", "text art generator"],
-    icon: TerminalIcon,
-    intro:
-      "Turn any image or photo into ASCII art — a picture made of text characters. Upload an image, adjust the width and contrast, then copy the result or download it as a .txt file. Everything runs in your browser, so your image is never uploaded.",
-    steps: ["Upload an image.", "Adjust the width and, if needed, invert for dark backgrounds.", "Copy the ASCII art or download it as text."],
-    faqs: [
-      { q: "What makes a good ASCII art source?", a: "High-contrast images with a clear subject work best. Increase the width for more detail, or lower it for a chunkier, more classic look." },
-      { q: "Where can I use the result?", a: "Anywhere monospaced text is supported — code comments, README files, terminals, Discord code blocks, and forum posts." },
-    ],
-    related: ["fancy-text-generator", "image-to-text", "meme-generator"],
-  },
   {
     slug: "passport-photo-maker",
     name: "Passport Photo Maker",
@@ -3630,7 +2960,7 @@ const baseDevTools: DevTool[] = [
       { q: "Will it meet official requirements?", a: "It gives you the correct size and resolution, but you're responsible for the photo itself — a plain light background, correct head size, neutral expression, and good lighting. Always check your country's official guidelines." },
       { q: "Are my photos uploaded?", a: "No — cropping and export happen entirely in your browser, so your photo never leaves your device." },
     ],
-    related: ["crop-image", "circle-crop", "remove-background"],
+    related: ["circle-crop", "remove-background"],
   },
   {
     slug: "chat-with-pdf",
@@ -3736,14 +3066,11 @@ export const TOOL_GUIDES: Record<string, string> = {
   "excel-to-pdf": "how-to-convert-excel-to-pdf",
   "powerpoint-to-pdf": "how-to-convert-powerpoint-to-pdf",
   "compress-image": "how-to-compress-an-image",
-  "crop-image": "how-to-crop-an-image-online",
   "audio-converter": "how-to-convert-audio-to-mp3",
   "enhance-audio": "how-to-remove-background-noise-from-audio",
   "pdf-to-pptx": "how-to-convert-pdf-to-powerpoint",
   "html-to-pdf": "how-to-convert-html-to-pdf",
-  "svg-to-png": "how-to-convert-svg-to-png",
   "json-xml": "how-to-convert-json-to-xml",
-  "markdown-to-pdf": "how-to-convert-markdown-to-pdf",
   "json-formatter": "how-to-format-and-validate-json",
   "password-generator": "how-to-create-a-strong-password",
   base64: "what-is-base64-encoding",
@@ -3752,8 +3079,6 @@ export const TOOL_GUIDES: Record<string, string> = {
   "meme-generator": "how-to-make-a-meme",
   "invoice-generator": "how-to-make-a-free-invoice",
   "time-calculator": "how-to-add-and-subtract-time",
-  "color-picker-from-image": "how-to-get-hex-color-from-image",
-  "image-to-svg": "how-to-convert-image-to-svg",
   "unlock-pdf": "how-to-unlock-a-pdf",
   "protect-pdf": "how-to-password-protect-a-pdf",
   "online-notepad": "free-online-notepad",
@@ -3762,20 +3087,15 @@ export const TOOL_GUIDES: Record<string, string> = {
   "cidr-calculator": "cidr-subnet-cheat-sheet",
   "remove-background": "how-to-remove-image-background",
   "qr-code": "how-to-add-a-logo-to-a-qr-code",
-  "css-minifier": "how-to-minify-css-javascript-html",
-  "js-minifier": "how-to-minify-css-javascript-html",
-  "html-minifier": "how-to-minify-css-javascript-html",
   "jpg-to-webp": "how-to-convert-image-to-webp",
   "typing-speed-test": "what-is-a-good-typing-speed",
   "cps-test": "what-is-a-good-cps",
-  "due-date-calculator": "how-to-calculate-your-due-date",
   "mortgage-calculator": "how-to-calculate-a-mortgage-payment",
   "what-is-my-ip": "what-is-my-ip-address",
   "word-frequency": "how-to-count-word-frequency",
   "barcode-generator": "how-to-generate-a-barcode",
   "salary-calculator": "how-to-convert-hourly-wage-to-salary",
   "reaction-time-test": "average-human-reaction-time",
-  "markdown-editor": "markdown-cheat-sheet",
   "text-to-speech": "how-to-convert-text-to-speech",
   "countdown-to-date": "how-to-make-a-countdown-to-a-date",
   "scientific-calculator": "order-of-operations-pemdas",
@@ -3790,7 +3110,6 @@ export const TOOL_GUIDES: Record<string, string> = {
   "ats-resume-checker": "is-your-resume-ats-friendly",
   "mock-data-generator": "how-to-generate-mock-data-for-testing",
   "http-status-codes": "301-vs-302-redirect",
-  "user-agent-parser": "what-is-a-user-agent",
   "slogan-generator": "how-to-write-a-slogan",
   "resume-summary-generator": "how-to-write-a-resume-summary",
   "hashtag-generator": "how-to-choose-hashtags",
@@ -3800,7 +3119,6 @@ export const TOOL_GUIDES: Record<string, string> = {
   "bmr-calculator": "how-many-calories-should-i-eat",
   "gpa-calculator": "how-to-calculate-gpa",
   "excel-formula-generator": "how-to-write-excel-formulas",
-  "blog-post-generator": "how-to-write-a-blog-post",
   "linkedin-post-generator": "how-to-write-a-linkedin-post",
   "story-generator": "how-to-write-a-short-story",
   "curl-to-code": "how-to-convert-curl-to-fetch",
@@ -3811,11 +3129,8 @@ export const TOOL_GUIDES: Record<string, string> = {
   "sales-tax-calculator": "how-to-calculate-sales-tax",
   "average-calculator": "mean-median-mode-explained",
   "number-to-words": "how-to-write-numbers-in-words",
-  "ad-copy-generator": "how-to-write-google-ad-copy",
   "youtube-title-generator": "how-to-write-youtube-titles",
-  "meta-description-generator": "how-to-write-a-meta-description",
   "review-response-generator": "how-to-respond-to-negative-reviews",
-  "cold-email-generator": "how-to-write-a-cold-email",
 };
 
 /**
@@ -3937,20 +3252,16 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
       "product-description-generator",
       "faq-generator",
       "excel-formula-generator",
-      "blog-post-generator",
       "linkedin-post-generator",
       "story-generator",
-      "ad-copy-generator",
       "youtube-title-generator",
-      "meta-description-generator",
       "review-response-generator",
-      "cold-email-generator",
     ],
   },
   {
     name: "Video & GIF",
     blurb: "Convert, compress, trim, and extract — in your browser.",
-    slugs: ["screen-recorder", "webcam-test", "video-to-gif", "video-to-mp4", "compress-video", "trim-video", "video-to-mp3"],
+    slugs: ["webcam-test", "video-to-gif", "video-to-mp4", "compress-video", "trim-video", "video-to-mp3"],
   },
   {
     name: "Audio",
@@ -3960,7 +3271,7 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
   {
     name: "Image Editing",
     blurb: "Crop, rotate, add text, and more — in your browser.",
-    slugs: ["remove-background", "image-upscaler", "crop-image", "rotate-image", "circle-crop", "passport-photo-maker", "add-text-to-image", "meme-generator", "color-picker-from-image", "image-to-ico", "signature-generator"],
+    slugs: ["remove-background", "image-upscaler", "rotate-image", "circle-crop", "passport-photo-maker", "add-text-to-image", "meme-generator", "signature-generator"],
   },
   {
     name: "Productivity",
@@ -3972,12 +3283,10 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
     blurb: "Format, inspect, test, and generate with AI.",
     slugs: [
       "http-status-codes",
-      "user-agent-parser",
       "mock-data-generator",
       "ascii-table",
       "gitignore-generator",
       "csv-to-json",
-      "url-parser",
       "regex-generator",
       "sql-generator",
       "code-explainer",
@@ -3987,31 +3296,24 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
       "sql-formatter",
       "xml-formatter",
       "code-beautifier",
-      "markdown-editor",
-      "json-to-typescript",
       "json-to-schema",
       "curl-to-code",
       "px-rem-converter",
       "jwt-decoder",
       "regex-tester",
-      "cron-explainer",
       "color-contrast-checker",
       "chmod-calculator",
       "cidr-calculator",
       "what-is-my-ip",
-      "credit-card-validator",
       "password-strength-checker",
       "bcrypt-generator",
-      "svg-optimizer",
       "html-minifier",
-      "css-minifier",
-      "js-minifier",
     ],
   },
   {
     name: "Web & SEO",
     blurb: "Ship and market your site.",
-    slugs: ["utm-builder", "meta-tag-generator", "favicon-generator", "robots-txt-generator"],
+    slugs: ["utm-builder", "meta-tag-generator", "robots-txt-generator"],
   },
   {
     name: "Converters",
@@ -4020,34 +3322,24 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
       ...imageFormatSlugs,
       "unit-converter",
       "timezone-converter",
-      "currency-converter",
-      "json-yaml",
       "json-toml",
       "csv-to-xlsx",
       "xlsx-to-csv",
       "markdown-to-html",
-      "markdown-to-pdf",
-      "html-to-markdown",
       "image-converter",
       "image-resizer",
       "compress-image",
       "bulk-image-converter",
-      "svg-to-png",
       "svg-to-image",
-      "image-to-svg",
       "heic-to-jpg",
       "heic-to-png",
       "image-to-text",
       "base64",
       "url-encoder",
-      "html-entities",
       "string-escape",
-      "json-to-csv",
       "json-xml",
-      "image-to-base64",
       "text-to-binary",
       "number-base-converter",
-      "roman-numeral",
       "number-to-words",
       "color-converter",
       "timestamp-converter",
@@ -4081,7 +3373,6 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
       "rotate-pdf",
       "delete-pdf-pages",
       "pdf-page-numbers",
-      "watermark-pdf",
       "protect-pdf",
       "unlock-pdf",
     ],
@@ -4110,8 +3401,6 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
       "final-grade-calculator",
       "aspect-ratio-calculator",
       "age-calculator",
-      "date-difference",
-      "due-date-calculator",
       "time-calculator",
     ],
   },
@@ -4119,17 +3408,12 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
     name: "Text",
     blurb: "Work with words and strings.",
     slugs: [
-      "fancy-text-generator",
       "word-counter",
       "case-converter",
-      "find-replace",
       "remove-line-breaks",
       "strip-html",
       "word-frequency",
-      "text-repeater",
       "slugify",
-      "line-sorter",
-      "text-diff",
       "lorem-ipsum",
     ],
   },
@@ -4142,12 +3426,7 @@ export const toolCategories: { name: string; blurb: string; slugs: string[] }[] 
       "wifi-qr",
       "qr-scanner",
       "barcode-generator",
-      "css-gradient-generator",
-      "box-shadow-generator",
-      "color-shades-generator",
-      "ascii-art-generator",
       "password-generator",
-      "random-string",
       "random-number-generator",
       "uuid-generator",
       "hash-generator",
@@ -4229,19 +3508,19 @@ export const categoryPages: CategoryPage[] = [
     name: "PDF",
     seoTitle: "PDF Tools",
     seoDescription:
-      "Free online PDF tools — merge, split, compress, rotate, watermark, add page numbers, sign, and convert PDF to and from Word, images, and text. Fast and private.",
+      "Free online PDF tools — merge, split, compress, rotate, add page numbers, sign, and convert PDF to and from Word, images, and text. Fast and private.",
     keywords: ["pdf tools", "merge pdf", "split pdf", "compress pdf", "pdf to word", "word to pdf", "edit pdf online"],
     h1: "Free PDF tools",
     intro:
-      "Everything you need to work with PDFs — merge, split, compress, rotate, watermark, number, and sign, plus conversions to and from Word, images, and plain text. Most tools run right in your browser, so your files stay private.",
+      "Everything you need to work with PDFs — merge, split, compress, rotate, number, and sign, plus conversions to and from Word, images, and plain text. Most tools run right in your browser, so your files stay private.",
     faqs: [
-      { q: "Are these PDF tools free?", a: "Nine are completely free with no sign-up: PDF to text, text to PDF, sign, rotate, delete pages, add page numbers, watermark, and add or remove a password. Merging, splitting, compressing, converting to or from images, and the Office conversions such as Word to PDF are Pro features." },
+      { q: "Are these PDF tools free?", a: "Eight are completely free with no sign-up: PDF to text, text to PDF, sign, rotate, delete pages, add page numbers, and add or remove a password. Merging, splitting, compressing, converting to or from images, and the Office conversions such as Word to PDF are Pro features." },
       { q: "Are my PDFs uploaded to a server?", a: "Most PDF tools run entirely in your browser, so your files never leave your device. The advanced Office conversions are processed securely on our server and deleted right after." },
       { q: "Is there a file size limit?", a: "Browser-based tools are limited mainly by your device's memory; server conversions accept files up to 15 MB." },
     ],
     explainer: {
       heading: "Which PDF tools run in your browser, and which need a server?",
-      body: "Most things you do to a PDF can happen entirely on your own machine, because the format is well documented and browsers are capable enough to read and rewrite it directly. That covers merging, splitting, rotating, deleting pages, adding page numbers or a watermark, signing, adding or removing a password, and pulling out the text. Those tools never upload your file, which matters because PDFs are so often contracts, statements, and medical letters. The exceptions are the Office conversions: turning Word, Excel, or PowerPoint into PDF, or a PDF back into an editable Word or PowerPoint file. Those depend on rendering engines too large to run in a browser, so the file is sent over an encrypted connection, converted, and deleted straight after, with a 15 MB limit. Nine of these tools are completely free with no sign-up; the rest, including merge, split, and compress, are Pro.",
+      body: "Most things you do to a PDF can happen entirely on your own machine, because the format is well documented and browsers are capable enough to read and rewrite it directly. That covers merging, splitting, rotating, deleting pages, adding page numbers, signing, adding or removing a password, and pulling out the text. Those tools never upload your file, which matters because PDFs are so often contracts, statements, and medical letters. The exceptions are the Office conversions: turning Word, Excel, or PowerPoint into PDF, or a PDF back into an editable Word or PowerPoint file. Those depend on rendering engines too large to run in a browser, so the file is sent over an encrypted connection, converted, and deleted straight after, with a 15 MB limit. Eight of these tools are completely free with no sign-up; the rest, including merge, split, and compress, are Pro.",
     },
   },
   {
@@ -4249,7 +3528,7 @@ export const categoryPages: CategoryPage[] = [
     name: "Converters",
     seoTitle: "Online Converters",
     seoDescription:
-      "Free online converters — convert images (JPG, PNG, WebP, HEIC), extract text with OCR, Markdown ↔ HTML, Base64, JSON/YAML/CSV, units, timezones, and number bases. Browser-based and private.",
+      "Free online converters — convert images (JPG, PNG, WebP, HEIC), extract text with OCR, Markdown → HTML, Base64, JSON/CSV/XML, units, timezones, and number bases. Browser-based and private.",
     keywords: ["online converter", "image converter", "heic to jpg", "markdown to html", "base64 converter", "unit converter", "image to text"],
     h1: "Free online converters",
     intro:
@@ -4260,7 +3539,7 @@ export const categoryPages: CategoryPage[] = [
     ],
     explainer: {
       heading: "What actually changes when you convert a file?",
-      body: "Converting a file rewrites the same information using a different set of rules, and what survives depends on how close those rules are. Moving a photo between JPG, PNG, and WebP re-encodes the pixels, so quality can drop if the target format is lossy, and transparency disappears when you convert to JPG, which has no concept of it. Converting data between JSON, YAML, CSV, and XML rearranges structure rather than content, but formats differ in what they can express, so nested data flattened into CSV loses its shape. Unit and number-base conversions are pure arithmetic and lose nothing at all. Nearly every converter here runs in your browser, so files are not uploaded and there is no size ceiling beyond your device's memory. Excel to CSV and the two HEIC converters are the exceptions and run on our server, because those formats need libraries browsers do not include.",
+      body: "Converting a file rewrites the same information using a different set of rules, and what survives depends on how close those rules are. Moving a photo between JPG, PNG, and WebP re-encodes the pixels, so quality can drop if the target format is lossy, and transparency disappears when you convert to JPG, which has no concept of it. Converting data between JSON, CSV, and XML rearranges structure rather than content, but formats differ in what they can express, so nested data flattened into CSV loses its shape. Unit and number-base conversions are pure arithmetic and lose nothing at all. Nearly every converter here runs in your browser, so files are not uploaded and there is no size ceiling beyond your device's memory. Excel to CSV and the two HEIC converters are the exceptions and run on our server, because those formats need libraries browsers do not include.",
     },
   },
   {
@@ -4268,7 +3547,7 @@ export const categoryPages: CategoryPage[] = [
     name: "Developer",
     seoTitle: "Developer Tools",
     seoDescription:
-      "Free online developer tools — JSON, SQL, and XML formatters, JWT decoder, regex tester, cron explainer, chmod and CIDR calculators, hashing, and validators. Fast, private, browser-based.",
+      "Free online developer tools — JSON, SQL, and XML formatters, JWT decoder, regex tester, cron generator, chmod and CIDR calculators, hashing, and validators. Fast, private, browser-based.",
     keywords: ["developer tools", "online dev tools", "json formatter", "jwt decoder", "regex tester", "cron expression", "hash generator"],
     h1: "Free developer tools",
     intro:
@@ -4305,17 +3584,13 @@ export const categoryPages: CategoryPage[] = [
       "image-resizer",
       "compress-image",
       "bulk-image-converter",
-      "svg-to-png",
       "svg-to-image",
-      "image-to-svg",
       "heic-to-jpg",
       "heic-to-png",
       "image-to-text",
       "remove-background",
       "images-to-pdf",
       "pdf-to-images",
-      "image-to-base64",
-      "favicon-generator",
     ],
   },
   {
@@ -4338,11 +3613,11 @@ export const categoryPages: CategoryPage[] = [
     name: "Text",
     seoTitle: "Text Tools",
     seoDescription:
-      "Free online text tools — word counter, case converter, find & replace, remove line breaks, strip HTML, word frequency, text diff, slugify, and lorem ipsum. Fast and private.",
-    keywords: ["text tools", "word counter", "case converter", "text diff", "remove line breaks", "strip html"],
+      "Free online text tools — word counter, case converter, remove line breaks, strip HTML, word frequency, slugify, and lorem ipsum. Fast and private.",
+    keywords: ["text tools", "word counter", "case converter", "word frequency", "remove line breaks", "strip html"],
     h1: "Free text tools",
     intro:
-      "Clean up, transform, and analyze text without leaving your browser — count words, change case, find and replace, compare versions, and more. Nothing is uploaded.",
+      "Clean up, transform, and analyze text without leaving your browser — count words, change case, check word frequency, strip formatting, and more. Nothing is uploaded.",
     faqs: [
       { q: "Is my text sent to a server?", a: "No — every text tool runs locally in your browser, so your content stays private." },
       { q: "Is there a length limit?", a: "You can paste large amounts of text; the practical limit is your device's memory." },
@@ -4357,8 +3632,8 @@ export const categoryPages: CategoryPage[] = [
     name: "Generators",
     seoTitle: "Online Generators",
     seoDescription:
-      "Free online generators — QR codes, Wi-Fi QR, bulk QR, CSS gradients, box-shadows, color shades, strong passwords, random strings and numbers, UUIDs, and hashes.",
-    keywords: ["qr code generator", "password generator", "uuid generator", "css gradient generator", "hash generator", "wifi qr code"],
+      "Free online generators — QR codes, Wi-Fi QR, bulk QR, barcodes, strong passwords, random numbers, UUIDs, and hashes.",
+    keywords: ["qr code generator", "password generator", "uuid generator", "barcode generator", "hash generator", "wifi qr code"],
     h1: "Free online generators",
     intro:
       "Generate the codes, styles, and values you need in seconds — QR codes, CSS effects, secure passwords, UUIDs, and more. Everything runs privately in your browser.",
@@ -4376,11 +3651,11 @@ export const categoryPages: CategoryPage[] = [
     name: "Web & SEO",
     seoTitle: "Web & SEO Tools",
     seoDescription:
-      "Free web & SEO tools — UTM campaign link builder, meta tag generator with live preview, and favicon generator. Ship and market your site faster.",
-    keywords: ["seo tools", "utm builder", "meta tag generator", "favicon generator", "open graph tags"],
+      "Free web & SEO tools — UTM campaign link builder and meta tag generator with live preview. Ship and market your site faster.",
+    keywords: ["seo tools", "utm builder", "meta tag generator", "open graph tags"],
     h1: "Free web & SEO tools",
     intro:
-      "Handy utilities for shipping and marketing a website — build trackable campaign links, generate SEO and Open Graph meta tags, and create favicons. All free and browser-based.",
+      "Handy utilities for shipping and marketing a website — build trackable campaign links and generate SEO and Open Graph meta tags. All free and browser-based.",
     faqs: [
       { q: "Are these tools free?", a: "Yes — every web & SEO tool here is free to use with no sign-up." },
       { q: "Do the meta tags work for social sharing?", a: "Yes — the meta tag generator produces title, description, and Open Graph tags for search engines and social previews." },
@@ -4423,7 +3698,7 @@ export const categoryPages: CategoryPage[] = [
     ],
     explainer: {
       heading: "How can a website convert video without uploading it?",
-      body: "These tools run a full video engine — FFmpeg, compiled to WebAssembly — inside the page itself. The first time you convert something, your browser downloads the engine (about 30 MB, cached after that); from then on, converting to MP4 or GIF, compressing, trimming, and extracting MP3 audio all happen on your own machine. Your file is read into the browser's memory and never leaves your device, which is also why there is a practical size limit: a long, high-resolution video can exhaust that memory, so short clips work best. The screen recorder and webcam test use the browser's own capture permissions and record locally too. The trade-off is honest: uploads to a server would handle bigger files, but then your video would be on someone else's computer. For the clips most people actually need converted, local processing is faster and private by construction.",
+      body: "These tools run a full video engine — FFmpeg, compiled to WebAssembly — inside the page itself. The first time you convert something, your browser downloads the engine (about 30 MB, cached after that); from then on, converting to MP4 or GIF, compressing, trimming, and extracting MP3 audio all happen on your own machine. Your file is read into the browser's memory and never leaves your device, which is also why there is a practical size limit: a long, high-resolution video can exhaust that memory, so short clips work best. The webcam test uses the browser's own camera permission and stays local too. The trade-off is honest: uploads to a server would handle bigger files, but then your video would be on someone else's computer. For the clips most people actually need converted, local processing is faster and private by construction.",
     },
   },
   {
@@ -4451,14 +3726,14 @@ export const categoryPages: CategoryPage[] = [
     name: "Image Editing",
     seoTitle: "Image Editing Tools",
     seoDescription:
-      "Free online image editing tools — crop, rotate, flip, circle-crop for avatars, add text to photos, and convert images to ICO. Everything runs in your browser; nothing is uploaded.",
-    keywords: ["image editing tools", "crop image", "rotate image", "add text to image", "circle crop", "image to ico"],
+      "Free online image editing tools — rotate, flip, circle-crop for avatars, add text to photos, upscale, and remove backgrounds. Everything runs in your browser; nothing is uploaded.",
+    keywords: ["image editing tools", "rotate image", "flip image", "add text to image", "circle crop"],
     h1: "Free image editing tools",
     intro:
-      "Crop, rotate, flip, round-crop, and caption your images. The editing happens in your browser, so your photos never leave your device and there is no upload to wait for. The one thing that travels is optional: if you ask the meme generator to write a caption for you, the words you type are sent to an AI service. No sign-up, no watermarks.",
+      "Rotate, flip, round-crop, and caption your images. The editing happens in your browser, so your photos never leave your device and there is no upload to wait for. The one thing that travels is optional: if you ask the meme generator to write a caption for you, the words you type are sent to an AI service. No sign-up, no watermarks.",
     faqs: [
       { q: "Are my images uploaded?", a: "Your images are not, no. Every edit is applied in your browser and the picture itself never leaves your device. The only exception is the meme generator's optional AI caption button, which sends the text you type, never the image, to an AI service." },
-      { q: "What formats can I edit?", a: "JPG, PNG, WebP, and most common image formats. Crop, rotate, and text keep your format; circle-crop outputs a transparent PNG and Image to ICO outputs a .ico file." },
+      { q: "What formats can I edit?", a: "JPG, PNG, WebP, and most common image formats. Rotate and add-text keep your format; circle-crop outputs a transparent PNG." },
       { q: "Do I need an account?", a: "No — all image editing tools are free with no sign-up." },
     ],
     explainer: {

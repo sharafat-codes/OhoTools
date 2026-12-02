@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-31",
   readingMinutes: 3,
   tags: ["Images"],
-  related: ["meme-generator", "add-text-to-image", "crop-image", "image-converter"],
+  related: ["meme-generator", "add-text-to-image", "image-converter"],
 };
 
 export function Body() {
@@ -49,8 +49,7 @@ export function Body() {
 
       <h2>Prep your image first</h2>
       <p>
-        Want a specific shape for the platform? <Link href="/tools/crop-image">Crop it</Link> first (square for
-        Instagram, 16:9 for a thumbnail). Need finer text control or a caption anywhere on the image, not just
+        Need finer text control or a caption anywhere on the image, not just
         top/bottom? Try <Link href="/tools/add-text-to-image">Add Text to Image</Link>.
       </p>
 

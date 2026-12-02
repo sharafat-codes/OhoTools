@@ -18,7 +18,7 @@ export const meta: PostMeta = {
   date: "2026-09-10",
   readingMinutes: 4,
   tags: ["Developer"],
-  related: ["json-to-schema", "json-formatter", "json-to-typescript"],
+  related: ["json-to-schema", "json-formatter"],
 };
 
 export function Body() {
@@ -65,8 +65,7 @@ export function Body() {
         From a single example, every field is marked required. Edit the <code>required</code> array to drop
         optional fields, and add constraints like <code>minLength</code>, <code>format</code>, or{" "}
         <code>enum</code> where you need stricter validation. Validate the JSON itself first with our{" "}
-        <Link href="/tools/json-formatter">JSON Formatter</Link>, and if you also need types, try{" "}
-        <Link href="/tools/json-to-typescript">JSON to TypeScript</Link>.
+        <Link href="/tools/json-formatter">JSON Formatter</Link>.
       </p>
 
       <h2>FAQ</h2>

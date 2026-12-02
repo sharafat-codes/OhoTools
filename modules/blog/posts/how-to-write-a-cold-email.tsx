@@ -1,24 +1,21 @@
-import Link from "next/link";
-
 import type { PostMeta } from "@/modules/blog";
 
 export const meta: PostMeta = {
   slug: "how-to-write-a-cold-email",
   title: "How to Write a Cold Email That Gets Replies",
   description:
-    "The structure of a cold email that works — subject line, personalized opener, value, and CTA — with examples and mistakes, plus a free AI cold email generator.",
+    "The structure of a cold email that works — subject line, personalized opener, value, and CTA — with examples and mistakes.",
   keywords: [
     "how to write a cold email",
     "cold email template",
     "cold email tips",
     "cold outreach email",
-    "cold email generator",
     "sales email",
   ],
   date: "2026-09-10",
   readingMinutes: 4,
   tags: ["Business", "AI"],
-  related: ["cold-email-generator", "ai-email-writer", "cover-letter-generator"],
+  related: ["ai-email-writer", "cover-letter-generator"],
 };
 
 export function Body() {
@@ -27,12 +24,6 @@ export function Body() {
       <p>
         A cold email works when it&apos;s short, relevant, and about the reader — not you. Get the subject line
         and first line right, make one clear ask, and you&apos;ll get replies. Here&apos;s the structure.
-      </p>
-
-      <h2>Draft one instantly</h2>
-      <p>
-        Describe your offer and prospect in the <Link href="/tools/cold-email-generator">AI Cold Email Generator</Link>{" "}
-        and get a personalized email with a subject line and call to action — then add your specifics.
       </p>
 
       <h2>The 4 parts</h2>

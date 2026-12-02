@@ -18,7 +18,7 @@ export const meta: PostMeta = {
   date: "2026-09-10",
   readingMinutes: 3,
   tags: ["Writing"],
-  related: ["number-to-words", "percentage-calculator", "roman-numeral"],
+  related: ["number-to-words", "percentage-calculator"],
 };
 
 export function Body() {

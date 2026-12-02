@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import type { PostMeta } from "@/modules/blog";
 
 export const meta: PostMeta = {
@@ -17,7 +15,7 @@ export const meta: PostMeta = {
   date: "2026-08-21",
   readingMinutes: 4,
   tags: ["Developer"],
-  related: ["user-agent-parser", "what-is-my-ip", "http-status-codes"],
+  related: ["what-is-my-ip", "http-status-codes"],
 };
 
 export function Body() {
@@ -31,9 +29,8 @@ export function Body() {
 
       <h2>Find yours instantly</h2>
       <p>
-        The <Link href="/tools/user-agent-parser">user agent parser</Link> shows your browser&apos;s exact
-        user-agent string and breaks it down into browser, OS, rendering engine, and device — all in your browser,
-        nothing uploaded. You can also paste any UA string to decode it.
+        Open your browser&apos;s developer tools (F12, or Cmd+Option+I on a Mac), switch to the Console tab, type{" "}
+        <code>navigator.userAgent</code> and press Enter — your exact user-agent string is printed.
       </p>
 
       <h2>What&apos;s inside a user agent?</h2>
@@ -71,8 +68,8 @@ export function Body() {
       <h2>FAQ</h2>
       <h3>What is my user agent?</h3>
       <p>
-        It&apos;s the exact string your browser sends — see it (and its decoded parts) in the{" "}
-        <Link href="/tools/user-agent-parser">user agent parser</Link>.
+        It&apos;s the exact string your browser sends with every request. To see it, type{" "}
+        <code>navigator.userAgent</code> in your browser&apos;s developer console.
       </p>
       <h3>Why does Chrome&apos;s user agent say &quot;Mozilla&quot; and &quot;Safari&quot;?</h3>
       <p>
@@ -87,7 +84,7 @@ export function Body() {
       <h3>Is reading a user agent a privacy risk?</h3>
       <p>
         On its own it&apos;s a broad identifier (browser/OS/device), but combined with other signals it can
-        contribute to fingerprinting. Our parser reads it locally and sends nothing to a server.
+        contribute to fingerprinting.
       </p>
     </>
   );

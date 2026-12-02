@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+import { REMOVED_TOOLS, REMOVED_POSTS } from "./lib/removed-pages";
+
 // Baseline security headers applied to every route. These are a minor trust /
 // quality signal and harden the site without affecting rendering.
 const securityHeaders = [
@@ -27,6 +29,17 @@ const nextConfig: NextConfig = {
   // hits the cap ("OS can't spawn worker thread", os error 11). Two workers
   // build reliably; the build is a little slower, never failed.
   experimental: { cpus: 2 },
+  // Removed tools and their how-to posts 301 to the category page (see
+  // lib/removed-pages.ts), including their /embed/ URLs.
+  async redirects() {
+    return [
+      ...Object.entries(REMOVED_TOOLS).flatMap(([slug, to]) => [
+        { source: `/tools/${slug}`, destination: to, permanent: true },
+        { source: `/embed/${slug}`, destination: to, permanent: true },
+      ]),
+      ...Object.entries(REMOVED_POSTS).map(([slug, to]) => ({ source: `/blog/${slug}`, destination: to, permanent: true })),
+    ];
+  },
   async headers() {
     return [
       // Everything except /embed/* gets the full hardening (incl. XFO).

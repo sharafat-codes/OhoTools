@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-08-13",
   readingMinutes: 3,
   tags: ["Productivity"],
-  related: ["countdown-to-date", "countdown-timer", "date-difference"],
+  related: ["countdown-to-date", "countdown-timer"],
 };
 
 export function Body() {
@@ -58,9 +58,8 @@ export function Body() {
 
       <h2>Just need the number of days?</h2>
       <p>
-        If you don&apos;t need a live clock and simply want the gap between two dates, the{" "}
-        <Link href="/tools/date-difference">date difference calculator</Link> gives you the total days, weeks, and
-        months at a glance.
+        If you only need someone&apos;s exact age or the time since a past date, the{" "}
+        <Link href="/tools/age-calculator">age calculator</Link> gives it in years, months, and days.
       </p>
 
       <h2>FAQ</h2>

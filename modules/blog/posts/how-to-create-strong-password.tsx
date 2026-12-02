@@ -17,7 +17,7 @@ export const meta: PostMeta = {
   date: "2026-07-22",
   readingMinutes: 5,
   tags: ["Security", "Passwords"],
-  related: ["password-generator", "random-string", "hash-generator"],
+  related: ["password-generator", "hash-generator"],
 };
 
 export function Body() {
@@ -55,8 +55,7 @@ export function Body() {
         The easiest way to get a strong, unpredictable password is to generate one. Our{" "}
         <Link href="/tools/password-generator">password generator</Link> uses your browser&apos;s
         secure random source, lets you set the length and character sets, and never sends anything to
-        a server. Need many tokens or API keys at once instead? Use the{" "}
-        <Link href="/tools/random-string">random string generator</Link>.
+        a server.
       </p>
 
       <h2>Passphrases: strong and memorable</h2>

@@ -61,8 +61,7 @@ export function Body() {
       <h2>Prepare the PDF first</h2>
       <p>
         You might want to <Link href="/tools/merge-pdf">merge several files</Link> into one before protecting
-        it, <Link href="/tools/compress-pdf">compress it</Link> for email, or{" "}
-        <Link href="/tools/watermark-pdf">add a watermark</Link>. See all the{" "}
+        it, or <Link href="/tools/compress-pdf">compress it</Link> for email. See all the{" "}
         <Link href="/tools/pdf">PDF tools</Link> here.
       </p>
 

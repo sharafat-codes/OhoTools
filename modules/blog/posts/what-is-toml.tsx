@@ -18,7 +18,7 @@ export const meta: PostMeta = {
   date: "2026-09-10",
   readingMinutes: 4,
   tags: ["Developer"],
-  related: ["json-toml", "json-yaml", "json-formatter"],
+  related: ["json-toml", "json-formatter"],
 };
 
 export function Body() {

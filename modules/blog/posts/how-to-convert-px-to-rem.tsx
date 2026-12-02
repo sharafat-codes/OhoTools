@@ -18,7 +18,7 @@ export const meta: PostMeta = {
   date: "2026-09-10",
   readingMinutes: 3,
   tags: ["Developer"],
-  related: ["px-rem-converter", "css-gradient-generator", "color-converter"],
+  related: ["px-rem-converter", "color-converter"],
 };
 
 export function Body() {
